@@ -1,0 +1,25 @@
+{
+  "name": "@app/agent-backend",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "0.3.207",
+    "@app/shared-types": "workspace:*",
+    "@hono/node-server": "2.0.8",
+    "@supabase/supabase-js": "2.110.2",
+    "hono": "4.12.29",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.5",
+    "tsx": "4.19.2",
+    "typescript": "5.9.3"
+  }
+}

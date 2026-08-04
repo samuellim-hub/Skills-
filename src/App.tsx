@@ -1,0 +1,69 @@
+import { useEffect } from 'react'
+import { Route, Routes, useLocation, useParams } from 'react-router-dom'
+import { AnimatePresence, motion } from 'framer-motion'
+import Nav from './components/Nav'
+import Footer from './components/Footer'
+import Home from './pages/Home'
+import Category from './pages/Category'
+import Product from './pages/Product'
+import { bySlug, getCategory } from './data/catalog'
+
+const EASE = [0.16, 1, 0.3, 1] as const
+
+/** Scroll to the top on navigation, or to the hash target when one is present. */
+function ScrollManager() {
+  const { pathname, hash } = useLocation()
+  useEffect(() => {
+    if (hash) {
+      const el = document.querySelector(hash)
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+        return
+      }
+    }
+    window.scrollTo(0, 0)
+  }, [pathname, hash])
+  return null
+}
+
+/**
+ * Categories and products sit at the same URL depth on zesttee.com
+ * (`/sg/sexual-health/ed` and `/sg/sexual-health/zesttee-ultra-performance-pack`),
+ * so one route resolves the slug against both collections.
+ */
+function CategoryOrProduct() {
+  const { slug = '' } = useParams()
+  if (getCategory(slug)) return <Category slug={slug} />
+  if (bySlug(slug)) return <Product slug={slug} />
+  return <Home />
+}
+
+export default function App() {
+  const location = useLocation()
+
+  return (
+    <div className="flex min-h-screen flex-col">
+      <Nav />
+      <ScrollManager />
+      <main className="flex-1">
+        <AnimatePresence mode="wait">
+          <motion.div
+            key={location.pathname}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.3, ease: EASE }}
+          >
+            <Routes location={location}>
+              <Route path="/" element={<Home />} />
+              <Route path="/sg/sexual-health" element={<Home />} />
+              <Route path="/sg/sexual-health/:slug" element={<CategoryOrProduct />} />
+              <Route path="*" element={<Home />} />
+            </Routes>
+          </motion.div>
+        </AnimatePresence>
+      </main>
+      <Footer />
+    </div>
+  )
+}

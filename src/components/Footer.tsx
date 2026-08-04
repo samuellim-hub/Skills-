@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { categories } from '../data/catalog'
+import { contact } from '../data/nav'
 import { Whatsapp } from './icons'
 
 const columns = [
@@ -29,13 +30,13 @@ export default function Footer() {
               delivered in a box that says nothing about what&rsquo;s inside.
             </p>
             <a
-              href="https://wa.me/6588899378"
+              href={contact.whatsappHref}
               className="mt-6 inline-flex items-center gap-2.5 rounded-full border border-hair px-4 py-2.5 text-[13.5px] font-medium text-ink transition-colors duration-300 hover:border-ink/30 hover:bg-canvas"
             >
               <span className="h-4 w-4 text-zest-600">
                 <Whatsapp />
               </span>
-              WhatsApp 8889-ZEST (9378)
+              WhatsApp {contact.whatsappNumber}
             </a>
           </div>
 
@@ -88,8 +89,8 @@ export default function Footer() {
             <span className="flex items-center gap-5">
               <span>Singapore</span>
               <span aria-hidden>&middot;</span>
-              <a href="mailto:info@zesttee.com" className="transition-colors hover:text-ink">
-                info@zesttee.com
+              <a href={`mailto:${contact.email}`} className="transition-colors hover:text-ink">
+                {contact.email}
               </a>
             </span>
           </div>

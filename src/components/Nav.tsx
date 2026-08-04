@@ -2,16 +2,10 @@ import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import { categories } from '../data/catalog'
+import { navCta, primaryLinks } from '../data/nav'
 import { Bag, Close, Menu, Search, User } from './icons'
 
 const EASE = [0.16, 1, 0.3, 1] as const
-
-const primaryLinks = [
-  { label: 'Sexual Health', to: '/sg/sexual-health', mega: true },
-  { label: 'How It Works', to: '/sg/sexual-health#how-it-works' },
-  { label: 'The Science', to: '/sg/sexual-health#science' },
-  { label: 'Reviews', to: '/sg/sexual-health#reviews' },
-]
 
 export default function Nav() {
   const [scrolled, setScrolled] = useState(false)
@@ -76,8 +70,8 @@ export default function Nav() {
               <Bag />
               <span className="absolute right-1 top-1 h-1.5 w-1.5 rounded-full bg-zest" />
             </button>
-            <Link to="/sg/sexual-health#assessment" className="btn-primary btn-sm ml-1.5 hidden md:inline-flex">
-              Free assessment
+            <Link to={navCta.to} className="btn-primary btn-sm ml-1.5 hidden md:inline-flex">
+              {navCta.label}
             </Link>
             <button
               className="ml-1 flex h-9 w-9 items-center justify-center rounded-full p-2 text-ink lg:hidden"
@@ -153,8 +147,8 @@ export default function Nav() {
                   </Link>
                 ))}
               </div>
-              <Link to="/sg/sexual-health#assessment" className="btn-primary !mt-4 w-full">
-                Start free assessment
+              <Link to={navCta.to} className="btn-primary !mt-4 w-full">
+                Start {navCta.label.toLowerCase()}
               </Link>
             </div>
           </motion.div>

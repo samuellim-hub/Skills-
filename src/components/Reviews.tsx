@@ -29,7 +29,7 @@ export default function Reviews() {
         <RevealGroup className="mt-14 grid gap-6 md:grid-cols-3" staggerChildren={0.1}>
           {reviews.map((r) => (
             <RevealItem key={r.author}>
-              <figure className="flex h-full flex-col rounded-2xl border border-hair bg-white p-8">
+              <figure className="flex h-full flex-col rounded-[3px] border border-hair bg-white p-8">
                 <div className="mb-5 flex gap-1 text-[#00B67A]">
                   {Array.from({ length: 5 }).map((_, i) => (
                     <span key={i} className="h-3.5 w-3.5">

@@ -14,6 +14,10 @@ export default {
           500: '#FBC302',
           600: '#D9A500',
           700: '#A87F00',
+          /** Large full-bleed fills — lighter and more lemon than the pack yellow,
+           *  which goes muddy at banner scale. */
+          banner: '#F6D82B',
+          bannerDeep: '#F2CE12',
         },
         ink: {
           DEFAULT: '#0A0A0A',

@@ -115,7 +115,7 @@ function PurchasePanel({ product }: { product: TProduct }) {
               <button
                 key={opt.id}
                 onClick={() => setPlan(opt.id)}
-                className={`flex w-full items-start gap-4 rounded-2xl border p-5 text-left transition-all duration-300 ease-zest ${
+                className={`flex w-full items-start gap-4 rounded-[3px] border p-5 text-left transition-all duration-300 ease-zest ${
                   active
                     ? 'border-ink bg-canvas'
                     : 'border-hair bg-white hover:border-ink/25'
@@ -134,7 +134,7 @@ function PurchasePanel({ product }: { product: TProduct }) {
                       {opt.title}
                     </span>
                     {opt.badge && (
-                      <span className="rounded-full bg-zest px-2 py-0.5 text-[10.5px] font-semibold text-ink">
+                      <span className="chip-zest">
                         {opt.badge}
                       </span>
                     )}
@@ -203,7 +203,7 @@ export default function Product({ slug }: { slug: string }) {
   return (
     <>
       {/* Breadcrumb */}
-      <div className="pt-20">
+      <div>
         <div className="shell py-5 text-[13px] text-ink-400">
           <Link to="/" className="transition-colors hover:text-ink">
             Home
@@ -221,8 +221,8 @@ export default function Product({ slug }: { slug: string }) {
       <section className="pb-20">
         <div className="shell grid gap-12 lg:grid-cols-2 lg:gap-16">
           {/* Gallery */}
-          <div className="lg:sticky lg:top-24 lg:self-start">
-            <div className="overflow-hidden rounded-3xl bg-canvas">
+          <div className="lg:sticky lg:top-[76px] lg:self-start">
+            <div className="frame-ink overflow-hidden">
               <AnimatePresence mode="wait">
                 <motion.img
                   key={gallery[active]}
@@ -243,7 +243,7 @@ export default function Product({ slug }: { slug: string }) {
                   <button
                     key={src}
                     onClick={() => setActive(i)}
-                    className={`h-[74px] w-[74px] shrink-0 overflow-hidden rounded-xl border bg-canvas p-2 transition-all duration-300 ease-zest ${
+                    className={`h-[74px] w-[74px] shrink-0 overflow-hidden rounded-[3px] border bg-white p-2 transition-all duration-300 ease-zest ${
                       active === i ? 'border-ink' : 'border-hair hover:border-ink/25'
                     }`}
                     aria-label={`View image ${i + 1}`}
@@ -263,7 +263,7 @@ export default function Product({ slug }: { slug: string }) {
               transition={{ duration: 0.7, ease: EASE }}
             >
               {product.badge && (
-                <span className="inline-block rounded-full bg-zest px-3 py-1 text-[11px] font-semibold tracking-tight text-ink">
+                <span className="chip-zest">
                   {product.badge}
                 </span>
               )}
@@ -379,7 +379,7 @@ export default function Product({ slug }: { slug: string }) {
             <div className="eyebrow">How to take it</div>
             <h2 className="display-md mt-4">Thirty seconds a day.</h2>
           </Reveal>
-          <RevealGroup className="mt-14 grid gap-px overflow-hidden rounded-2xl bg-hair md:grid-cols-3">
+          <RevealGroup className="mt-14 grid gap-px overflow-hidden rounded-[3px] bg-hair md:grid-cols-3">
             {[
               {
                 n: '01',
@@ -464,7 +464,7 @@ export default function Product({ slug }: { slug: string }) {
           <RevealGroup className="mt-14 grid gap-6 md:grid-cols-3">
             {reviews.map((r) => (
               <RevealItem key={r.author}>
-                <figure className="flex h-full flex-col rounded-2xl border border-hair bg-white p-8">
+                <figure className="flex h-full flex-col rounded-[3px] border border-hair bg-white p-8">
                   <div className="mb-5 flex gap-1 text-[#00B67A]">
                     {Array.from({ length: 5 }).map((_, i) => (
                       <span key={i} className="h-3.5 w-3.5">

@@ -7,13 +7,25 @@ const marks = [
   { Icon: Shield, title: 'Singapore-Registered', body: 'HSA-registered medication, licensed doctors.' },
 ]
 
-export default function TrustBar({ compact = false }: { compact?: boolean }) {
+export default function TrustBar({
+  compact = false,
+  onBanner = false,
+}: {
+  compact?: boolean
+  /** Yellow grounds need ink icons — the zest accent disappears against them. */
+  onBanner?: boolean
+}) {
   if (compact) {
     return (
       <div className="flex flex-wrap items-center gap-x-8 gap-y-3">
         {marks.map(({ Icon, title }) => (
-          <span key={title} className="flex items-center gap-2 text-[13px] font-medium text-ink-600">
-            <span className="h-4 w-4 text-zest-600">
+          <span
+            key={title}
+            className={`flex items-center gap-2 text-[13px] font-semibold uppercase tracking-[0.08em] ${
+              onBanner ? 'text-ink/70' : 'text-ink-600'
+            }`}
+          >
+            <span className={`h-4 w-4 ${onBanner ? 'text-ink' : 'text-zest-600'}`}>
               <Icon />
             </span>
             {title}

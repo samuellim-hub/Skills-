@@ -16,11 +16,11 @@ export default function ProductCard({ product, index = 0 }: { product: Product; 
     >
       <Link
         to={`/sg/sexual-health/${product.slug}`}
-        className="card-hover flex h-full flex-col overflow-hidden rounded-2xl border border-hair bg-white"
+        className="card-hover flex h-full flex-col overflow-hidden rounded-[3px] border border-hair bg-white"
       >
         <div className="relative aspect-[4/3] overflow-hidden bg-canvas">
           {product.badge && (
-            <span className="absolute left-4 top-4 z-10 rounded-full bg-zest px-3 py-1 text-[11px] font-semibold tracking-tight text-ink">
+            <span className="chip-zest absolute left-4 top-4 z-10">
               {product.badge}
             </span>
           )}

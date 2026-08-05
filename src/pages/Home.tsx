@@ -2,100 +2,118 @@ import { useRef } from 'react'
 import { Link } from 'react-router-dom'
 import { motion, useScroll, useTransform } from 'framer-motion'
 import { bySlug, categories, pillars, products } from '../data/catalog'
+import { socialProof } from '../data/nav'
 import Reveal, { RevealGroup, RevealItem } from '../components/Reveal'
 import TrustBar from '../components/TrustBar'
 import ProductCard from '../components/ProductCard'
 import Steps from '../components/Steps'
 import Reviews from '../components/Reviews'
-import { Arrow, Check } from '../components/icons'
+import { Arrow, Check, Star } from '../components/icons'
 
 const EASE = [0.16, 1, 0.3, 1] as const
 
 function Hero() {
   const ref = useRef<HTMLDivElement>(null)
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end start'] })
-  const y = useTransform(scrollYProgress, [0, 1], [0, 90])
-  const scale = useTransform(scrollYProgress, [0, 1], [1, 1.06])
-  const fade = useTransform(scrollYProgress, [0, 0.85], [1, 0])
+  const y = useTransform(scrollYProgress, [0, 1], [0, 60])
 
   return (
-    <section ref={ref} className="relative overflow-hidden pt-28 md:pt-32">
-      <div className="shell">
-        <div className="mx-auto max-w-4xl text-center">
+    <section ref={ref} className="banner-zest relative overflow-hidden">
+      <div className="shell grid items-center gap-12 py-16 md:py-20 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:py-24">
+        <div>
           <motion.div
-            initial={{ opacity: 0, y: 16 }}
+            initial={{ opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, ease: EASE }}
-            className="eyebrow"
+            transition={{ duration: 0.6, ease: EASE }}
           >
-            Men&rsquo;s Sexual Health &middot; Singapore
+            <span className="chip-ink">Singapore&rsquo;s discreet men&rsquo;s health clinic</span>
           </motion.div>
 
           <motion.h1
             initial={{ opacity: 0, y: 26 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.9, ease: EASE, delay: 0.08 }}
-            className="display-xl mt-6"
+            transition={{ duration: 0.85, ease: EASE, delay: 0.08 }}
+            className="display-lg mt-7 text-ink"
           >
-            Your personal best.
+            Men&rsquo;s Sexual
             <br />
-            <span className="relative inline-block">
-              Every single day.
-              <motion.span
-                className="absolute -bottom-3 left-0 h-[6px] w-full origin-left rounded-full bg-zest md:-bottom-6 md:h-[9px]"
-                initial={{ scaleX: 0 }}
-                animate={{ scaleX: 1 }}
-                transition={{ duration: 1, ease: EASE, delay: 0.65 }}
-              />
-            </span>
+            Health Clinic
           </motion.h1>
 
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, ease: EASE, delay: 0.22 }}
-            className="lede mx-auto mt-8 max-w-xl"
+            transition={{ duration: 0.8, ease: EASE, delay: 0.18 }}
+            className="mt-6 max-w-lg text-[clamp(1rem,1.3vw,1.1875rem)] leading-relaxed text-ink/75"
           >
-            Singapore-registered medication and daily performance packs, prescribed by licensed
-            doctors and delivered in a box that gives nothing away.
+            Get treatment for ED, PE, low testosterone and prostate concerns. Build your personalised
+            improvement plan in five minutes &mdash; no clinic visit required.
           </motion.p>
 
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, ease: EASE, delay: 0.32 }}
-            className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row"
+            transition={{ duration: 0.8, ease: EASE, delay: 0.28 }}
+            className="mt-9 flex flex-col gap-3 sm:flex-row"
           >
-            <Link to="/sg/sexual-health#assessment" className="btn-primary w-full sm:w-auto">
+            <Link to="/sg/sexual-health#assessment" className="btn-primary group">
               Start free assessment
+              <span className="h-4 w-4 transition-transform duration-500 ease-zest group-hover:translate-x-1">
+                <Arrow />
+              </span>
             </Link>
-            <Link to="/sg/sexual-health/ed" className="btn-ghost w-full sm:w-auto">
-              Shop treatments
+            <Link to="/sg/sexual-health/zesttee-ultra-performance-pack" className="btn-ghost">
+              Shop supplements
             </Link>
           </motion.div>
 
-          <motion.p
+          <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            transition={{ duration: 0.8, delay: 0.5 }}
-            className="mt-6 text-[13px] text-ink-400"
+            transition={{ duration: 0.8, delay: 0.45 }}
+            className="mt-8 flex flex-wrap items-center gap-3"
           >
-            5-minute assessment &middot; No clinic visit &middot; Delivered in 1&ndash;2 business days
-          </motion.p>
+            <span className="flex gap-0.5 text-ink">
+              {Array.from({ length: 5 }).map((_, i) => (
+                <span key={i} className="h-[15px] w-[15px]">
+                  <Star />
+                </span>
+              ))}
+            </span>
+            <span className="text-[13px] font-medium text-ink/70">{socialProof.trustLine}</span>
+          </motion.div>
         </div>
-      </div>
 
-      {/* Hero product — parallaxed */}
-      <motion.div style={{ y, scale, opacity: fade }} className="relative mt-14 md:mt-16">
-        <motion.img
-          src="/products/hero-lineup.jpg"
-          alt="Zesttee daily packs and monthly box"
-          initial={{ opacity: 0, y: 42 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1.2, ease: EASE, delay: 0.3 }}
-          className="mx-auto w-full max-w-[1100px] px-4"
-        />
-      </motion.div>
+        {/* Framed product — the brand's signature black container */}
+        <motion.div
+          style={{ y }}
+          initial={{ opacity: 0, scale: 0.96 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 1, ease: EASE, delay: 0.2 }}
+          className="relative mx-auto w-full max-w-[520px]"
+        >
+          <div className="frame-ink aspect-[4/3.4] overflow-hidden">
+            <img
+              src="/products/hero-lineup.jpg"
+              alt="Zesttee daily packs and monthly box"
+              className="h-full w-full object-contain p-6"
+            />
+          </div>
+          <motion.div
+            initial={{ opacity: 0, y: 14 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, ease: EASE, delay: 0.7 }}
+            className="badge-stat absolute -bottom-5 right-5 text-left sm:right-8"
+          >
+            <div className="text-[22px] font-bold leading-none tracking-tight">
+              {socialProof.customers}
+            </div>
+            <div className="mt-1.5 text-[9.5px] font-semibold uppercase tracking-[0.14em] text-white/70">
+              {socialProof.customersLabel}
+            </div>
+          </motion.div>
+        </motion.div>
+      </div>
     </section>
   )
 }
@@ -116,7 +134,7 @@ function Pillars() {
           </p>
         </Reveal>
 
-        <RevealGroup className="mt-16 grid gap-px overflow-hidden rounded-2xl bg-hair md:grid-cols-3">
+        <RevealGroup className="mt-16 grid gap-px overflow-hidden rounded-[3px] bg-hair md:grid-cols-3">
           {pillars.map((p) => (
             <RevealItem key={p.n}>
               <div className="h-full bg-white p-9 md:p-10">
@@ -164,7 +182,7 @@ function CategoryGrid() {
             >
               <Link
                 to={`/sg/sexual-health/${c.id}`}
-                className="card-hover group relative flex h-full flex-col overflow-hidden rounded-2xl border border-hair bg-canvas"
+                className="card-hover group relative flex h-full flex-col overflow-hidden rounded-[3px] border border-hair bg-canvas"
               >
                 <div
                   className={`relative z-10 flex min-h-[300px] flex-1 flex-col p-7 pr-[34%] sm:p-9 md:min-h-[340px] md:p-10 ${
@@ -295,31 +313,29 @@ function AssessmentCTA() {
     <section id="assessment" className="py-24 md:py-32">
       <div className="shell">
         <Reveal>
-          <div className="relative overflow-hidden rounded-3xl bg-zest px-8 py-16 md:px-16 md:py-20">
+          <div className="banner-zest relative overflow-hidden border-[3px] border-ink px-8 py-14 md:px-14 md:py-16">
             <div className="relative z-10 max-w-xl">
-              <h2 className="display-md text-ink">
+              <span className="chip-ink">Free · Five minutes · Fully online</span>
+              <h2 className="display-md mt-6 text-ink">
                 Five minutes now.
                 <br /> A different year ahead.
               </h2>
-              <p className="mt-5 max-w-md text-[16px] leading-relaxed text-ink/70">
+              <p className="mt-5 max-w-md text-[16px] leading-relaxed text-ink/75">
                 Answer a few questions, speak to a Singapore-licensed doctor, and get exactly what
                 you need &mdash; nothing you don&rsquo;t.
               </p>
               <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-                <a href="#" className="btn-dark">
+                <Link to="/sg/sexual-health#assessment" className="btn-primary">
                   Start free assessment
-                </a>
-                <a
-                  href="https://wa.me/6588899378"
-                  className="btn border border-ink/15 bg-white/30 px-7 py-3.5 text-ink backdrop-blur hover:bg-white/60"
-                >
+                </Link>
+                <a href="https://wa.me/6588899378" className="btn-ghost">
                   WhatsApp us instead
                 </a>
               </div>
             </div>
-            {/* Product sits on its own white plate — multiply-blending a white
-                pack onto the yellow band muddies it. */}
-            <div className="pointer-events-none absolute bottom-10 right-10 hidden w-[40%] max-w-[420px] overflow-hidden rounded-2xl bg-white p-6 shadow-[0_30px_70px_-30px_rgba(10,10,10,0.35)] lg:block">
+            {/* White plate keeps the pack legible — multiply-blending it onto the
+                yellow ground turns the box muddy. */}
+            <div className="frame-ink pointer-events-none absolute bottom-12 right-12 hidden w-[38%] max-w-[400px] overflow-hidden p-5 lg:block">
               <img src="/products/welcome-box.jpg" alt="" loading="lazy" className="w-full" />
             </div>
           </div>

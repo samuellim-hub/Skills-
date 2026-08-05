@@ -2,123 +2,233 @@ import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import { categories } from '../data/catalog'
-import { navCta, primaryLinks } from '../data/nav'
-import { Bag, Close, Menu, Search, User } from './icons'
+import { announcement, primaryLinks, promo, utilityLinks, type NavLink as TNavLink } from '../data/nav'
+import { Bag, Chevron, Close, Menu, Search, Star, User } from './icons'
 
 const EASE = [0.16, 1, 0.3, 1] as const
 
+function AnnouncementBar() {
+  return (
+    <div className="bg-ink">
+      <Link
+        to={announcement.to}
+        className="flex items-center justify-center gap-2 py-[7px] text-center text-[10.5px] font-semibold uppercase tracking-[0.16em] text-zest transition-colors duration-300 hover:text-white"
+      >
+        <span className="h-2.5 w-2.5">
+          <Star />
+        </span>
+        {announcement.text}
+        <span className="h-2.5 w-2.5">
+          <Star />
+        </span>
+      </Link>
+    </div>
+  )
+}
+
+function UtilityBar() {
+  return (
+    <div className="border-t border-white/10 bg-ink">
+      <div className="shell flex h-8 items-center justify-between">
+        {/* Secondary links would wrap on narrow screens — the drawer carries them there */}
+        <nav className="hidden items-center gap-6 sm:flex">
+          {utilityLinks.map((l) => (
+            <Link
+              key={l.label}
+              to={l.to}
+              className="text-[10.5px] font-semibold uppercase tracking-[0.14em] text-white/60 transition-colors duration-200 hover:text-white"
+            >
+              {l.label}
+            </Link>
+          ))}
+        </nav>
+        <div className="flex w-full items-center justify-end gap-4">
+          <Link
+            to="/sg/sexual-health#assessment"
+            className="text-[10.5px] font-semibold uppercase tracking-[0.14em] text-white/60 transition-colors duration-200 hover:text-white"
+          >
+            Dashboard
+          </Link>
+          <button className="h-[15px] w-[15px] text-white/60 transition-colors hover:text-white" aria-label="Account">
+            <User />
+          </button>
+          <button className="relative h-[15px] w-[15px] text-white/60 transition-colors hover:text-white" aria-label="Bag">
+            <Bag />
+            <span className="absolute -right-1 -top-1 h-1.5 w-1.5 rounded-full bg-zest" />
+          </button>
+        </div>
+      </div>
+    </div>
+  )
+}
+
+function PromoBar() {
+  return (
+    /* Deeper yellow + rule keeps the strip readable where a yellow hero follows it. */
+    <div className="border-b-2 border-ink bg-zest-bannerDeep">
+      <a
+        href={promo.to}
+        className="block py-[7px] text-center text-[10.5px] font-semibold uppercase tracking-[0.1em] text-ink"
+      >
+        <span aria-hidden>🎁</span> {promo.text}
+      </a>
+    </div>
+  )
+}
+
+/** Compact list panel for the non-category menus. */
+function DropdownPanel({ link }: { link: TNavLink }) {
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: -6 }}
+      animate={{ opacity: 1, y: 0 }}
+      exit={{ opacity: 0, y: -6 }}
+      transition={{ duration: 0.26, ease: EASE }}
+      className="absolute left-1/2 top-full z-50 w-[330px] -translate-x-1/2 border-2 border-ink bg-white p-2 shadow-[0_24px_60px_-24px_rgba(10,10,10,0.35)]"
+    >
+      {link.children?.map((c) => (
+        <Link
+          key={c.label}
+          to={c.to}
+          className="group/item block px-4 py-3 transition-colors duration-200 hover:bg-zest-banner"
+        >
+          <div className="text-[14px] font-semibold tracking-tight text-ink">{c.label}</div>
+          {c.note && <div className="mt-0.5 text-[12.5px] leading-snug text-ink-500">{c.note}</div>}
+        </Link>
+      ))}
+    </motion.div>
+  )
+}
+
+/** Full-width imagery menu for "What We Treat". */
+function MegaPanel() {
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: -8 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.3, ease: EASE }}
+      className="absolute inset-x-0 top-full z-50 border-y-2 border-ink bg-white"
+    >
+      <div className="shell grid grid-cols-5 gap-5 py-8">
+        {categories.map((c, i) => (
+          <motion.div
+            key={c.id}
+            initial={{ opacity: 0, y: 10 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.38, ease: EASE, delay: 0.04 * i }}
+          >
+            <Link to={`/sg/sexual-health/${c.id}`} className="group/tile block">
+              {/* White interior: the packs are shot on white, so a yellow ground
+                  either shows a hard seam or (with multiply) stains them yellow. */}
+              <div className="mb-3 aspect-[4/3] overflow-hidden border-2 border-ink bg-white">
+                <img
+                  src={c.image}
+                  alt=""
+                  className="h-full w-full object-contain p-3 transition-transform duration-700 ease-zest group-hover/tile:scale-[1.07]"
+                />
+              </div>
+              <div className="text-[13.5px] font-semibold tracking-tight text-ink">{c.name}</div>
+              <p className="mt-1 text-[12px] leading-snug text-ink-500">{c.blurb}</p>
+            </Link>
+          </motion.div>
+        ))}
+      </div>
+    </motion.div>
+  )
+}
+
 export default function Nav() {
-  const [scrolled, setScrolled] = useState(false)
-  const [mega, setMega] = useState(false)
+  const [open, setOpen] = useState<string | null>(null)
   const [mobile, setMobile] = useState(false)
   const location = useLocation()
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 8)
-    onScroll()
-    window.addEventListener('scroll', onScroll, { passive: true })
-    return () => window.removeEventListener('scroll', onScroll)
-  }, [])
-
-  // Close every overlay on navigation.
-  useEffect(() => {
-    setMega(false)
+    setOpen(null)
     setMobile(false)
   }, [location.pathname, location.hash])
 
   return (
-    <header
-      className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ease-zest ${
-        scrolled || mega ? 'border-b border-hair bg-white/85 backdrop-blur-xl' : 'bg-white/0'
-      }`}
-      onMouseLeave={() => setMega(false)}
-    >
-      <div className="shell">
-        <div className="flex h-14 items-center justify-between">
-          {/* Brand */}
-          <Link to="/" className="flex shrink-0 items-center gap-2" aria-label="Zesttee home">
-            <img src="/products/logo-zesttee.png" alt="Zesttee" className="h-[22px] w-auto" />
-          </Link>
+    <header className="relative z-50">
+      <AnnouncementBar />
+      <UtilityBar />
 
-          {/* Desktop nav */}
-          <nav className="hidden items-center gap-9 lg:flex">
-            {primaryLinks.map((l) => (
-              <div key={l.label} onMouseEnter={() => setMega(!!l.mega)}>
-                <NavLink
-                  to={l.to}
-                  className={({ isActive }) =>
-                    `link-underline text-[13.5px] font-medium tracking-tight transition-colors duration-200 ${
-                      isActive && l.mega ? 'text-ink' : 'text-ink-600 hover:text-ink'
-                    }`
-                  }
-                >
-                  {l.label}
-                </NavLink>
-              </div>
-            ))}
-          </nav>
-
-          {/* Utilities */}
-          <div className="flex items-center gap-1.5">
-            <button className="hidden h-9 w-9 items-center justify-center rounded-full p-2 text-ink-600 transition-colors hover:bg-canvas hover:text-ink sm:flex" aria-label="Search">
-              <Search />
-            </button>
-            <button className="hidden h-9 w-9 items-center justify-center rounded-full p-2 text-ink-600 transition-colors hover:bg-canvas hover:text-ink sm:flex" aria-label="Account">
-              <User />
-            </button>
-            <button className="relative flex h-9 w-9 items-center justify-center rounded-full p-2 text-ink-600 transition-colors hover:bg-canvas hover:text-ink" aria-label="Bag">
-              <Bag />
-              <span className="absolute right-1 top-1 h-1.5 w-1.5 rounded-full bg-zest" />
-            </button>
-            <Link to={navCta.to} className="btn-primary btn-sm ml-1.5 hidden md:inline-flex">
-              {navCta.label}
+      {/* Main bar — the only sticky row, so the page keeps its chrome light on scroll */}
+      <div
+        className="sticky top-0 z-50 border-b-2 border-ink bg-white/95 backdrop-blur-xl"
+        onMouseLeave={() => setOpen(null)}
+      >
+        <div className="shell">
+          <div className="flex h-[60px] items-center justify-between gap-6">
+            <Link to="/" className="shrink-0" aria-label="Zesttee home">
+              <span className="text-[19px] font-bold uppercase tracking-[0.24em] text-ink">Zesttee</span>
             </Link>
-            <button
-              className="ml-1 flex h-9 w-9 items-center justify-center rounded-full p-2 text-ink lg:hidden"
-              onClick={() => setMobile((v) => !v)}
-              aria-label="Menu"
-            >
-              {mobile ? <Close /> : <Menu />}
-            </button>
+
+            <nav className="hidden items-center gap-7 lg:flex">
+              {primaryLinks.map((l) => {
+                const hasPanel = l.mega || !!l.children
+                return (
+                  <div key={l.label} onMouseEnter={() => setOpen(hasPanel ? l.label : null)}>
+                    <NavLink
+                      to={l.to}
+                      className={({ isActive }) =>
+                        `flex items-center gap-1 whitespace-nowrap text-[12px] font-semibold uppercase tracking-[0.09em] transition-colors duration-200 ${
+                          isActive ? 'text-ink' : 'text-ink-600 hover:text-ink'
+                        }`
+                      }
+                    >
+                      {l.label}
+                      {hasPanel && (
+                        <motion.span
+                          animate={{ rotate: open === l.label ? 180 : 0 }}
+                          transition={{ duration: 0.3, ease: EASE }}
+                          className="h-3 w-3"
+                        >
+                          <Chevron />
+                        </motion.span>
+                      )}
+                    </NavLink>
+                  </div>
+                )
+              })}
+            </nav>
+
+            <div className="flex items-center gap-2">
+              <button
+                className="hidden h-9 w-9 items-center justify-center p-2 text-ink-600 transition-colors hover:text-ink sm:flex"
+                aria-label="Search"
+              >
+                <Search />
+              </button>
+              <button
+                className="flex h-9 w-9 items-center justify-center p-2 text-ink lg:hidden"
+                onClick={() => setMobile((v) => !v)}
+                aria-label="Menu"
+              >
+                {mobile ? <Close /> : <Menu />}
+              </button>
+            </div>
           </div>
         </div>
+
+        {/* Panels */}
+        <AnimatePresence>
+          {open &&
+            (() => {
+              const link = primaryLinks.find((l) => l.label === open)
+              if (!link) return null
+              if (link.mega) return <MegaPanel key="mega" />
+              if (link.children)
+                return (
+                  <div key={link.label} className="relative hidden lg:block">
+                    <DropdownPanel link={link} />
+                  </div>
+                )
+              return null
+            })()}
+        </AnimatePresence>
       </div>
 
-      {/* Mega menu */}
-      <AnimatePresence>
-        {mega && (
-          <motion.div
-            initial={{ opacity: 0, y: -8 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -8 }}
-            transition={{ duration: 0.32, ease: EASE }}
-            className="absolute inset-x-0 top-14 hidden border-b border-hair bg-white/95 backdrop-blur-xl lg:block"
-          >
-            <div className="shell grid grid-cols-5 gap-6 py-9">
-              {categories.map((c, i) => (
-                <motion.div
-                  key={c.id}
-                  initial={{ opacity: 0, y: 10 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.4, ease: EASE, delay: 0.04 * i }}
-                >
-                  <Link to={`/sg/sexual-health/${c.id}`} className="group block">
-                    <div className="mb-3 aspect-[4/3] overflow-hidden rounded-xl bg-canvas">
-                      <img
-                        src={c.image}
-                        alt=""
-                        className="h-full w-full object-contain p-3 transition-transform duration-700 ease-zest group-hover:scale-[1.06]"
-                      />
-                    </div>
-                    <div className="text-[13.5px] font-semibold tracking-tight text-ink">{c.name}</div>
-                    <p className="mt-1 text-[12.5px] leading-snug text-ink-500">{c.blurb}</p>
-                  </Link>
-                </motion.div>
-              ))}
-            </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      <PromoBar />
 
       {/* Mobile drawer */}
       <AnimatePresence>
@@ -128,27 +238,32 @@ export default function Nav() {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.36, ease: EASE }}
-            className="overflow-hidden border-t border-hair bg-white lg:hidden"
+            className="overflow-hidden border-b-2 border-ink bg-white lg:hidden"
           >
             <div className="shell space-y-1 py-5">
-              {categories.map((c) => (
-                <Link
-                  key={c.id}
-                  to={`/sg/sexual-health/${c.id}`}
-                  className="flex items-center justify-between rounded-lg px-2 py-3 text-[17px] font-semibold tracking-tight hover:bg-canvas"
-                >
-                  {c.name}
-                </Link>
-              ))}
-              <div className="!mt-4 border-t border-hair pt-4">
-                {primaryLinks.slice(1).map((l) => (
-                  <Link key={l.label} to={l.to} className="block px-2 py-2.5 text-[15px] text-ink-600">
+              {primaryLinks.map((l) => (
+                <div key={l.label}>
+                  <Link
+                    to={l.to}
+                    className="block px-2 py-3 text-[15px] font-semibold uppercase tracking-[0.08em] text-ink"
+                  >
                     {l.label}
                   </Link>
-                ))}
-              </div>
-              <Link to={navCta.to} className="btn-primary !mt-4 w-full">
-                Start {navCta.label.toLowerCase()}
+                  {(l.mega ? categories.map((c) => ({ label: c.name, to: `/sg/sexual-health/${c.id}` })) : l.children)?.map(
+                    (c) => (
+                      <Link
+                        key={c.label}
+                        to={c.to}
+                        className="block px-5 py-2 text-[14px] text-ink-500 transition-colors hover:text-ink"
+                      >
+                        {c.label}
+                      </Link>
+                    ),
+                  )}
+                </div>
+              ))}
+              <Link to="/sg/sexual-health#assessment" className="btn-primary !mt-5 w-full">
+                Start free assessment
               </Link>
             </div>
           </motion.div>

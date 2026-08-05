@@ -43,29 +43,62 @@
     @apply text-[clamp(1rem,1.4vw,1.3125rem)] leading-relaxed text-ink-500;
   }
 
-  /* Buttons */
+  /* Buttons — square-cut to match the brand's graphic, poster-like language */
   .btn {
-    @apply inline-flex items-center justify-center gap-2 rounded-full text-[15px] font-semibold
-           transition-all duration-300 ease-zest focus:outline-none focus-visible:ring-2
-           focus-visible:ring-zest focus-visible:ring-offset-2;
+    @apply inline-flex items-center justify-center gap-2 rounded-[3px] text-[14px] font-semibold
+           uppercase tracking-[0.06em] transition-all duration-300 ease-zest focus:outline-none
+           focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2;
   }
   .btn-primary {
-    @apply btn bg-zest px-7 py-3.5 text-ink hover:bg-zest-400
-           hover:shadow-[0_10px_30px_-8px_rgba(251,195,2,0.65)] active:scale-[0.98];
+    @apply btn bg-ink px-7 py-4 text-white hover:bg-[#1d1d1f]
+           hover:shadow-[0_12px_30px_-10px_rgba(10,10,10,0.5)] active:scale-[0.985];
   }
   .btn-dark {
-    @apply btn bg-ink px-7 py-3.5 text-white hover:bg-[#1d1d1f] active:scale-[0.98];
+    @apply btn-primary;
   }
   .btn-ghost {
-    @apply btn border border-hair bg-white px-7 py-3.5 text-ink hover:border-ink/30
-           hover:bg-canvas active:scale-[0.98];
+    @apply btn border-2 border-ink bg-white px-7 py-[14px] text-ink hover:bg-ink hover:text-white
+           active:scale-[0.985];
+  }
+  .btn-zest {
+    @apply btn border-2 border-ink bg-zest px-7 py-[14px] text-ink hover:bg-zest-400
+           active:scale-[0.985];
   }
   .btn-sm {
-    @apply px-5 py-2.5 text-[13.5px];
+    @apply px-5 py-2.5 text-[12px];
   }
 
   .hairline {
     @apply border-hair;
+  }
+
+  /* Brand furniture ---------------------------------------------------- */
+
+  /** Full-bleed yellow banner used for heroes and closing CTAs. */
+  .banner-zest {
+    @apply bg-zest-banner;
+  }
+
+  /** Heavy black frame around imagery — the brand's signature container. */
+  .frame-ink {
+    @apply border-[3px] border-ink bg-white;
+  }
+
+  /** Small black label chip sitting above a headline. */
+  .chip-ink {
+    @apply inline-block rounded-[2px] bg-ink px-3.5 py-2 text-[10.5px] font-semibold uppercase
+           tracking-[0.14em] text-white;
+  }
+
+  /** Yellow counterpart, for badges that sit on white. */
+  .chip-zest {
+    @apply inline-block rounded-[2px] border border-ink bg-zest px-2.5 py-1 text-[10px]
+           font-semibold uppercase tracking-[0.1em] text-ink;
+  }
+
+  /** Black stat badge that overlaps the corner of a framed image. */
+  .badge-stat {
+    @apply bg-ink px-5 py-3 text-center text-white;
   }
 
   /* Underline that grows from the left on hover */
@@ -83,7 +116,7 @@
 
   .card-hover {
     @apply transition-all duration-500 ease-zest hover:-translate-y-1
-           hover:shadow-[0_24px_60px_-24px_rgba(10,10,10,0.18)];
+           hover:border-ink hover:shadow-[0_24px_60px_-24px_rgba(10,10,10,0.22)];
   }
 }
 

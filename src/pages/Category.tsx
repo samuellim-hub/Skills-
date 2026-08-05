@@ -86,7 +86,7 @@ export default function Category({ slug }: { slug: string }) {
   return (
     <>
       {/* Breadcrumb */}
-      <div className="pt-20">
+      <div>
         <div className="shell py-5 text-[13px] text-ink-400">
           <Link to="/" className="transition-colors hover:text-ink">
             Home
@@ -101,22 +101,21 @@ export default function Category({ slug }: { slug: string }) {
       </div>
 
       {/* Category hero */}
-      <section className="border-b border-hair pb-16 md:pb-20">
-        <div className="shell grid items-center gap-12 lg:grid-cols-[1.05fr_1fr] lg:gap-16">
+      <section className="banner-zest">
+        <div className="shell grid items-center gap-12 py-14 md:py-16 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
           <div>
             <motion.div
               initial={{ opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, ease: EASE }}
-              className="eyebrow"
             >
-              {category.short}
+              <span className="chip-ink">{category.name}</span>
             </motion.div>
             <motion.h1
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.85, ease: EASE, delay: 0.06 }}
-              className="display-lg mt-5 whitespace-pre-line"
+              className="display-lg mt-6 whitespace-pre-line text-ink"
             >
               {category.headline}
             </motion.h1>
@@ -124,34 +123,32 @@ export default function Category({ slug }: { slug: string }) {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, ease: EASE, delay: 0.16 }}
-              className="lede mt-6 max-w-lg"
+              className="mt-6 max-w-lg text-[clamp(1rem,1.3vw,1.125rem)] leading-relaxed text-ink/75"
             >
               {category.sub}
             </motion.p>
 
-            {category.stat && (
-              <motion.div
-                initial={{ opacity: 0, y: 18 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.8, ease: EASE, delay: 0.26 }}
-                className="mt-9 flex items-center gap-4 border-l-2 border-zest pl-5"
-              >
-                <span className="text-[40px] font-bold leading-none tracking-tightest text-ink">
-                  {category.stat.value}
-                </span>
-                <span className="max-w-[220px] text-[14px] leading-snug text-ink-500">
-                  {category.stat.label}
-                </span>
-              </motion.div>
-            )}
+            <motion.div
+              initial={{ opacity: 0, y: 18 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, ease: EASE, delay: 0.28 }}
+              className="mt-9 flex flex-col gap-3 sm:flex-row"
+            >
+              <Link to="/sg/sexual-health#assessment" className="btn-primary">
+                Start free assessment
+              </Link>
+              <a href="https://wa.me/6588899378" className="btn-ghost">
+                Ask a doctor
+              </a>
+            </motion.div>
 
             <motion.div
               initial={{ opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, ease: EASE, delay: 0.34 }}
-              className="mt-10"
+              transition={{ duration: 0.8, ease: EASE, delay: 0.36 }}
+              className="mt-9"
             >
-              <TrustBar compact />
+              <TrustBar compact onBanner />
             </motion.div>
           </div>
 
@@ -159,19 +156,31 @@ export default function Category({ slug }: { slug: string }) {
             initial={{ opacity: 0, scale: 0.96 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 1, ease: EASE, delay: 0.15 }}
-            className="rounded-3xl bg-canvas p-8 md:p-12"
+            className="relative mx-auto w-full max-w-[500px]"
           >
-            <img
-              src={category.image}
-              alt={category.name}
-              className="mx-auto w-full max-w-[460px] mix-blend-multiply"
-            />
+            <div className="frame-ink aspect-[4/3.2] overflow-hidden">
+              <img
+                src={category.image}
+                alt={category.name}
+                className="h-full w-full object-contain p-7"
+              />
+            </div>
+            {category.stat && (
+              <div className="badge-stat absolute -bottom-5 right-5 max-w-[210px] text-left sm:right-8">
+                <div className="text-[22px] font-bold leading-none tracking-tight">
+                  {category.stat.value}
+                </div>
+                <div className="mt-1.5 text-[9.5px] font-semibold uppercase leading-snug tracking-[0.12em] text-white/70">
+                  {category.stat.label}
+                </div>
+              </div>
+            )}
           </motion.div>
         </div>
       </section>
 
       {/* Filter bar */}
-      <div className="sticky top-14 z-30 border-b border-hair bg-white/85 backdrop-blur-xl">
+      <div className="sticky top-[60px] z-30 border-b border-hair bg-white/85 backdrop-blur-xl">
         <div className="shell flex items-center justify-between gap-6 py-4">
           <div className="no-scrollbar flex gap-2 overflow-x-auto">
             {filters
@@ -214,7 +223,7 @@ export default function Category({ slug }: { slug: string }) {
             <div className="eyebrow">The Zesttee advantage</div>
             <h2 className="display-md mt-4">Built to remove every excuse.</h2>
           </Reveal>
-          <div className="mt-14 grid gap-px overflow-hidden rounded-2xl bg-hair md:grid-cols-3">
+          <div className="mt-14 grid gap-px overflow-hidden rounded-[3px] bg-hair md:grid-cols-3">
             {advantages.map(({ Icon, title, body }, i) => (
               <motion.div
                 key={title}

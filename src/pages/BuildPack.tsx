@@ -13,69 +13,42 @@ const EASE = [0.16, 1, 0.3, 1] as const
  */
 type Blend = {
   id: string
+  slug: string
   name: string
   goal: string
   actives: string
   price: number
+  perDay: number
   image: string
 }
 
+/** Prices, names and benefit lines scraped from the live supplement pages. */
 const blends: Blend[] = [
-  {
-    id: 'performance',
-    name: 'Male Performance Blend',
-    goal: 'Firm erections and blood flow',
-    actives: 'Arginine-Citrulline · Fenugreek',
-    price: 34,
-    image: '/products/performance-pouch.jpg',
-  },
-  {
-    id: 'supercharge',
-    name: 'Super Charge Blend',
-    goal: 'Rapid onset before the moment',
-    actives: 'Fast-acting performance complex',
-    price: 42,
-    image: '/products/ultra-performance-sachet.jpg',
-  },
-  {
-    id: 'testosterone',
-    name: 'Max Testosterone Blend',
-    goal: 'Drive, energy, mood and endurance',
-    actives: 'Tongkat Ali · Vitamin D3',
-    price: 46,
-    image: '/products/hero-lineup.jpg',
-  },
-  {
-    id: 'control',
-    name: 'ControlX Blend',
-    goal: 'Ejaculatory control and calm',
-    actives: '5-HTP · Ashwagandha · SAMe',
-    price: 38,
-    image: '/products/control-pack-sachet.jpg',
-  },
-  {
-    id: 'engorgement',
-    name: 'Total Engorgement Blend',
-    goal: 'Fullness and girth at peak',
-    actives: 'Nitric oxide complex',
-    price: 40,
-    image: '/products/size-pack-am.jpg',
-  },
-  {
-    id: 'prostate',
-    name: 'Prostate Supreme Blend',
-    goal: 'Urination, flow and volume',
-    actives: 'Saw Palmetto · Pygeum · Lycopene',
-    price: 36,
-    image: '/products/prostate-pouch.jpg',
-  },
+  { id: 'male-performance', slug: 'male-performance-blend', name: 'Male Performance Blend',
+    goal: 'Performance, size and ejaculation control', actives: 'L-Arginine · Maca · Horny Goat Weed',
+    price: 22.5, perDay: 0.75, image: '/products/performance-pouch.jpg' },
+  { id: 'power-stamina', slug: 'power-stamina-blend', name: 'Power & Stamina Blend',
+    goal: 'Harder erections and longer sessions', actives: 'Korean Red Ginseng · Tribulus · Cayenne',
+    price: 45, perDay: 1.5, image: '/products/ultra-performance-sachet.jpg' },
+  { id: 'super-charge', slug: 'super-charge-blend', name: 'Super Charge Blend',
+    goal: 'Rapid onset before the moment', actives: 'L-Arginine · Ginkgo · Catuaba',
+    price: 39, perDay: 1.3, image: '/products/ultra-erect-1.jpg' },
+  { id: 'testosterone', slug: 'testosterone-blend', name: 'Testosterone Blend',
+    goal: 'Drive, energy, focus and mood', actives: 'Vitamin D3 · Zinc · D-Aspartic Acid',
+    price: 34.5, perDay: 1.15, image: '/products/hero-lineup.jpg' },
+  { id: 'engorgement', slug: 'total-engorgement-blend', name: 'Total Engorgement Blend',
+    goal: 'Maximum fullness and girth', actives: 'L-Arginine · Pygeum · Saw Palmetto',
+    price: 48, perDay: 1.6, image: '/products/size-pack-am.jpg' },
+  { id: 'controlx', slug: 'controlx', name: 'ControlX',
+    goal: 'Ejaculatory control without numbing', actives: 'Rhodiola · Lemon Balm · Saffron',
+    price: 39, perDay: 1.3, image: '/products/control-pack-sachet.jpg' },
 ]
 
 /** Volume discount — the more blends in one packet, the cheaper each becomes. */
 const discountFor = (n: number) => (n >= 5 ? 0.25 : n >= 4 ? 0.2 : n >= 3 ? 0.15 : n >= 2 ? 0.08 : 0)
 
 export default function BuildPack() {
-  const [picked, setPicked] = useState<string[]>(['performance'])
+  const [picked, setPicked] = useState<string[]>(['male-performance'])
 
   const toggle = (id: string) =>
     setPicked((p) => (p.includes(id) ? p.filter((x) => x !== id) : [...p, id]))
@@ -83,7 +56,7 @@ export default function BuildPack() {
   const { subtotal, discount, total } = useMemo(() => {
     const sub = blends.filter((b) => picked.includes(b.id)).reduce((s, b) => s + b.price, 0)
     const rate = discountFor(picked.length)
-    const disc = Math.round(sub * rate)
+    const disc = Math.round(sub * rate * 100) / 100
     return { subtotal: sub, discount: disc, total: sub - disc }
   }, [picked])
 
@@ -184,7 +157,7 @@ export default function BuildPack() {
                       <span className="mt-3 text-[12.5px] text-ink-400">{b.actives}</span>
                       <span className="mt-4 text-[14px] font-semibold tabular-nums text-ink">
                         SGD {b.price}
-                        <span className="font-normal text-ink-400"> /month</span>
+                        <span className="font-normal text-ink-400"> /mth · ${b.perDay.toFixed(2)}/day</span>
                       </span>
                     </span>
                   </motion.button>
@@ -223,7 +196,7 @@ export default function BuildPack() {
                           >
                             <span className="text-[14px] leading-snug text-ink-600">{b.name}</span>
                             <span className="shrink-0 text-[14px] tabular-nums text-ink">
-                              {b.price}
+                              {b.price.toFixed(2)}
                             </span>
                           </motion.li>
                         ))}
@@ -234,18 +207,18 @@ export default function BuildPack() {
                 <dl className="mt-5 space-y-2 border-t-2 border-ink pt-5 text-[14px]">
                   <div className="flex justify-between">
                     <dt className="text-ink-500">Subtotal</dt>
-                    <dd className="tabular-nums text-ink">SGD {subtotal}</dd>
+                    <dd className="tabular-nums text-ink">SGD {subtotal.toFixed(2)}</dd>
                   </div>
                   {discount > 0 && (
                     <div className="flex justify-between">
                       <dt className="text-ink-500">Bundle discount {Math.round(rate * 100)}%</dt>
-                      <dd className="tabular-nums text-ink">&minus; SGD {discount}</dd>
+                      <dd className="tabular-nums text-ink">&minus; SGD {discount.toFixed(2)}</dd>
                     </div>
                   )}
                   <div className="flex items-baseline justify-between pt-2">
                     <dt className="text-[15px] font-semibold text-ink">Monthly total</dt>
                     <dd className="text-[24px] font-bold tabular-nums tracking-tight text-ink">
-                      SGD {total}
+                      SGD {total.toFixed(2)}
                     </dd>
                   </div>
                 </dl>

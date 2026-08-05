@@ -8,6 +8,7 @@ import Category from './pages/Category'
 import Product from './pages/Product'
 import Assessment from './pages/Assessment'
 import BuildPack from './pages/BuildPack'
+import Supplement from './pages/Supplement'
 import { bySlug, getCategory } from './data/catalog'
 
 const EASE = [0.16, 1, 0.3, 1] as const
@@ -40,6 +41,11 @@ function CategoryOrProduct() {
   return <Home />
 }
 
+function SupplementRoute() {
+  const { slug = '' } = useParams()
+  return <Supplement slug={slug} />
+}
+
 export default function App() {
   const location = useLocation()
 
@@ -61,6 +67,7 @@ export default function App() {
               <Route path="/sg/sexual-health" element={<Home />} />
               <Route path="/sg/assessment" element={<Assessment />} />
               <Route path="/sg/build-your-own-pack" element={<BuildPack />} />
+              <Route path="/sg/supplements/:slug" element={<SupplementRoute />} />
               <Route path="/sg/sexual-health/:slug" element={<CategoryOrProduct />} />
               <Route path="*" element={<Home />} />
             </Routes>

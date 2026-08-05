@@ -129,7 +129,7 @@ export const products: Product[] = [
     bullets: ['4–6 hours of support', 'Available in 50mg and 100mg', 'Take 30–60 minutes before'],
   },
   {
-    slug: 'generic-cialis',
+    slug: 'cialis',
     name: 'Generic Cialis',
     generic: 'Tadalafil',
     tagline: 'Up to 36 hours of spontaneity.',
@@ -187,7 +187,7 @@ export const products: Product[] = [
     ],
   },
   {
-    slug: 'performance-pack',
+    slug: 'zesttee-performance-pack',
     name: 'Performance Pack',
     tagline: 'Robust erection and elevated stamina, daily.',
     category: 'ed',
@@ -257,7 +257,7 @@ export const products: Product[] = [
     ],
   },
   {
-    slug: 'control-pack',
+    slug: 'zesttee-control-pack',
     name: 'Control Pack',
     tagline: 'Calm the mind. Extend the moment.',
     category: 'pe',
@@ -272,7 +272,7 @@ export const products: Product[] = [
 
   // ── Testosterone ────────────────────────────────────────────────────────
   {
-    slug: 'testosterone-pack',
+    slug: 'zesttee-testosterone-pack',
     name: 'Testosterone Pack',
     tagline: 'Hormonal optimisation and vitality.',
     category: 'testosterone',
@@ -288,7 +288,7 @@ export const products: Product[] = [
 
   // ── Prostate ────────────────────────────────────────────────────────────
   {
-    slug: 'prostate-pack',
+    slug: 'zesttee-prostate-pack',
     name: 'Prostate Pack',
     tagline: 'Essential care for men over 40.',
     category: 'prostate',
@@ -303,7 +303,7 @@ export const products: Product[] = [
 
   // ── Size ────────────────────────────────────────────────────────────────
   {
-    slug: 'am-size-pack',
+    slug: 'zesttee-am-size-pack',
     name: 'AM Size Pack',
     tagline: 'Maximises engorgement and size during the day.',
     category: 'size',
@@ -316,7 +316,7 @@ export const products: Product[] = [
     ],
   },
   {
-    slug: 'pm-size-pack',
+    slug: 'zesttee-pm-size-pack',
     name: 'PM Size Pack',
     tagline: 'Night-time rejuvenation for ongoing vitality.',
     category: 'size',

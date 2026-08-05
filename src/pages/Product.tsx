@@ -26,23 +26,23 @@ const blendsBySlug: Record<string, { name: string; note: string }[]> = {
     { name: 'Testosterone Blend', note: 'The hormonal floor everything else stands on.' },
     { name: 'Total Engorgement Blend', note: 'Fullness and firmness at peak.' },
   ],
-  'performance-pack': [
+  'zesttee-performance-pack': [
     { name: 'Arginine-Citrulline', note: 'Nitric oxide precursors for blood flow.' },
     { name: 'Fenugreek', note: 'Supports libido and free testosterone.' },
     { name: 'Male Performance Blend', note: 'Arousal, drive and firmness.' },
   ],
-  'control-pack': [
+  'zesttee-control-pack': [
     { name: '5-HTP', note: 'Serotonin support for ejaculatory control.' },
     { name: 'Ashwagandha', note: 'Calms the stress response behind the clock.' },
     { name: 'ControlX', note: 'Extends performance time.' },
     { name: 'SAMe', note: 'Mood and nervous-system balance.' },
   ],
-  'testosterone-pack': [
+  'zesttee-testosterone-pack': [
     { name: 'Tongkat Ali', note: 'Traditional testosterone support, clinically studied.' },
     { name: 'Vitamin D3', note: '5x dose — the most common deficiency in men.' },
     { name: 'Max Testosterone Blend', note: 'Energy, endurance, focus and mood.' },
   ],
-  'prostate-pack': [
+  'zesttee-prostate-pack': [
     { name: 'Saw Palmetto', note: 'The best-studied botanical for prostate health.' },
     { name: 'Pygeum', note: 'Supports robust, complete urination.' },
     { name: 'Lycopene', note: 'Antioxidant support for prostate tissue.' },
@@ -57,13 +57,13 @@ const galleryFor = (p: TProduct): string[] => {
       '/products/hero-lineup.jpg',
       '/products/welcome-box.jpg',
     ],
-    'performance-pack': ['/products/hero-lineup.jpg', '/products/welcome-box.jpg'],
-    'testosterone-pack': ['/products/hero-lineup.jpg', '/products/yellow-box.jpg'],
-    'control-pack': ['/products/control-wipes.jpg', '/products/welcome-box.jpg'],
-    'prostate-pack': ['/products/hero-lineup.jpg', '/products/welcome-box.jpg'],
+    'zesttee-performance-pack': ['/products/hero-lineup.jpg', '/products/welcome-box.jpg'],
+    'zesttee-testosterone-pack': ['/products/hero-lineup.jpg', '/products/yellow-box.jpg'],
+    'zesttee-control-pack': ['/products/control-wipes.jpg', '/products/welcome-box.jpg'],
+    'zesttee-prostate-pack': ['/products/hero-lineup.jpg', '/products/welcome-box.jpg'],
     priligy: ['/products/welcome-box.jpg'],
-    'am-size-pack': ['/products/size-pack-pm.jpg', '/products/welcome-box.jpg'],
-    'pm-size-pack': ['/products/size-pack-am.jpg', '/products/welcome-box.jpg'],
+    'zesttee-am-size-pack': ['/products/size-pack-pm.jpg', '/products/welcome-box.jpg'],
+    'zesttee-pm-size-pack': ['/products/size-pack-am.jpg', '/products/welcome-box.jpg'],
   }
   return [p.image, ...(extra[p.slug] ?? ['/products/welcome-box.jpg'])]
 }

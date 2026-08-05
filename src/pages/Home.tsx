@@ -286,7 +286,7 @@ function SystemBand() {
 }
 
 function Featured() {
-  const featured = ['zesttee-ultra-performance-pack', 'priligy', 'testosterone-pack', 'sildenafil']
+  const featured = ['zesttee-ultra-performance-pack', 'priligy', 'zesttee-testosterone-pack', 'sildenafil']
     .map((s) => products.find((p) => p.slug === s)!)
     .filter(Boolean)
 

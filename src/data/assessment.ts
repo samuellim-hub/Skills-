@@ -83,11 +83,11 @@ export const questions: Question[] = [
 
 /** Products we surface per concern, split by how quickly the man wants results. */
 const recommendationMap: Record<CategoryId, { fast: string[]; natural: string[] }> = {
-  ed: { fast: ['sildenafil', 'generic-cialis'], natural: ['zesttee-ultra-performance-pack', 'performance-pack'] },
-  pe: { fast: ['priligy', 'control-spray'], natural: ['control-pack'] },
-  testosterone: { fast: [], natural: ['testosterone-pack'] },
-  prostate: { fast: [], natural: ['prostate-pack'] },
-  size: { fast: [], natural: ['am-size-pack'] },
+  ed: { fast: ['sildenafil', 'cialis'], natural: ['zesttee-ultra-performance-pack', 'zesttee-performance-pack'] },
+  pe: { fast: ['priligy', 'control-spray'], natural: ['zesttee-control-pack'] },
+  testosterone: { fast: [], natural: ['zesttee-testosterone-pack'] },
+  prostate: { fast: [], natural: ['zesttee-prostate-pack'] },
+  size: { fast: [], natural: ['zesttee-am-size-pack'] },
 }
 
 export type Answers = Record<string, string[]>

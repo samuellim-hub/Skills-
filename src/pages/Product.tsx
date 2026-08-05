@@ -3,6 +3,7 @@ import { Link, Navigate } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import {
   bySlug,
+  categoryPath,
   formatPrice,
   getCategory,
   priceUnit,
@@ -209,7 +210,7 @@ export default function Product({ slug }: { slug: string }) {
             Home
           </Link>
           <span className="mx-2">/</span>
-          <Link to={`/sg/sexual-health/${category.id}`} className="transition-colors hover:text-ink">
+          <Link to={categoryPath(category)} className="transition-colors hover:text-ink">
             {category.name}
           </Link>
           <span className="mx-2">/</span>
@@ -492,7 +493,7 @@ export default function Product({ slug }: { slug: string }) {
             <Reveal className="flex flex-wrap items-end justify-between gap-6">
               <h2 className="display-md">Pairs well with</h2>
               <Link
-                to={`/sg/sexual-health/${category.id}`}
+                to={categoryPath(category)}
                 className="text-[15px] font-medium text-ink link-underline"
               >
                 All {category.name}

@@ -232,7 +232,7 @@ export default function Assessment() {
                 </p>
 
                 <Link
-                  to="/sg/sexual-health/ed"
+                  to="/sg/sitemap"
                   className="mt-8 inline-flex items-center gap-2 text-[15px] font-medium text-ink link-underline"
                 >
                   Or browse everything yourself

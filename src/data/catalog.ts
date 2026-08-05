@@ -25,7 +25,7 @@ export type Product = {
   bullets: string[]
 }
 
-export type CategoryId = 'ed' | 'pe' | 'testosterone' | 'prostate' | 'size'
+export type CategoryId = 'ed' | 'pe' | 'testosterone' | 'prostate' | 'size' | 'hair'
 
 export type Category = {
   id: CategoryId
@@ -36,7 +36,19 @@ export type Category = {
   sub: string
   stat?: { value: string; label: string }
   image: string
+  /** Original photography on the brand CDN. Used first, with `image` as fallback. */
+  remoteImage?: string
+  /** Hair loss lives at its own top-level path rather than under sexual health. */
+  path?: string
 }
+
+/** Where a category's landing page lives. */
+export const categoryPath = (c: Pick<Category, 'id' | 'path'>) =>
+  c.path ?? `/sg/sexual-health/${c.id}`
+
+/** Where a product's detail page lives — hair products sit under /sg/hair-loss. */
+export const productPath = (p: Pick<Product, 'slug' | 'category'>) =>
+  p.category === 'hair' ? `/sg/hair-loss/${p.slug}` : `/sg/sexual-health/${p.slug}`
 
 export const formatPrice = (p: Price): string => {
   switch (p.kind) {
@@ -74,6 +86,7 @@ export const categories: Category[] = [
     sub: 'Singapore-registered medication and double-dose performance packs, prescribed by a licensed doctor and delivered to your door in a plain box.',
     stat: { value: '40%', label: 'of men experience ED by age 40' },
     image: '/products/ed-sachets-row.jpg',
+    remoteImage: 'https://media.zesttee.com/cms/ed-mainpage_6038-a.jpg',
   },
   {
     id: 'pe',
@@ -84,6 +97,7 @@ export const categories: Category[] = [
     sub: 'The only approved medication for premature ejaculation, plus all-natural desensitisers and a daily pack that calms the stress response behind it.',
     stat: { value: '1 in 3', label: 'men experience PE' },
     image: '/products/control-pack-sachet.jpg',
+    remoteImage: 'https://media.zesttee.com/cms/pe-mainpage_6039-a.jpg',
   },
   {
     id: 'testosterone',
@@ -113,6 +127,18 @@ export const categories: Category[] = [
     stat: { value: '60', label: 'day structured programme' },
     image: '/products/size-pack-am.jpg',
   },
+  {
+    id: 'hair',
+    name: 'Men’s Hair Loss',
+    short: 'Hair Loss',
+    blurb: 'Finasteride, minoxidil and a daily follicle pack — the three-part plan that holds the line.',
+    headline: 'Hair loss looks\ndifferent on us.',
+    sub: 'Ninety-five per cent of male hair loss is androgenetic alopecia, and it does not pause while you think about it. Block the hormone, feed the follicle, and start while there is still hair to save.',
+    stat: { value: '40%', label: 'of men have hair loss by age 35' },
+    image: '/products/yellow-box.jpg',
+    remoteImage: 'https://media.zesttee.com/cms/hairtree2-9216-a_12146-a.jpg',
+    path: '/sg/hair-loss',
+  },
 ]
 
 export const products: Product[] = [
@@ -130,35 +156,45 @@ export const products: Product[] = [
   },
   {
     slug: 'cialis',
+    name: 'Cialis',
+    generic: 'Tadalafil',
+    tagline: 'Up to 36 hours. Stop planning your evening around a tablet.',
+    category: 'ed',
+    price: { kind: 'per-tablet', amount: 9.6 },
+    image: '/products/med-cialis.jpg',
+    bullets: ['Up to 36 hours of support', '5mg daily also treats prostate enlargement', 'Effective for 81% of men'],
+  },
+  {
+    slug: 'generic-cialis',
     name: 'Generic Cialis',
     generic: 'Tadalafil',
-    tagline: 'Up to 36 hours of spontaneity.',
+    tagline: 'The same 36-hour molecule, at 40% less.',
     category: 'ed',
     price: { kind: 'per-tablet', amount: 5.64 },
     image: '/products/med-cialis.jpg',
     badge: 'Best value',
-    bullets: ['Up to 36 hours of support', 'Available in 5mg daily low-dose', 'Plan nothing. Be ready anyway.'],
+    bullets: ['Up to 36 hours of support', 'SGD 158 for 5mg × 28 tablets', 'Clinically equivalent to the brand'],
   },
   {
     slug: 'spedra',
     name: 'Spedra',
     generic: 'Avanafil',
-    tagline: 'Fast-acting support in as little as 15 minutes.',
+    tagline: 'Ready in as little as 15 minutes.',
     category: 'ed',
-    price: { kind: 'at-consult' },
+    price: { kind: 'per-tablet', amount: 28.5 },
     image: '/products/med-spedra.jpg',
     badge: 'Fastest onset',
-    bullets: ['Works in as little as 15 minutes', 'Newer-generation molecule', 'Prescription medication'],
+    bullets: ['Works in as little as 15 minutes', 'Newer-generation molecule, fewer side effects', 'Singapore-registered'],
   },
   {
     slug: 'levitra',
     name: 'Levitra',
     generic: 'Vardenafil',
-    tagline: 'Proven efficacy for firm erections.',
+    tagline: 'The reliable second look — and the first choice for diabetics.',
     category: 'ed',
-    price: { kind: 'at-consult' },
+    price: { kind: 'per-tablet', amount: 22 },
     image: '/products/med-levitra.jpg',
-    bullets: ['Reliable, well-studied option', 'A strong alternative if others underperform', 'Prescription medication'],
+    bullets: ['Often works when sildenafil has not', 'Better results in men with diabetes', '4–8 hours of support'],
   },
   {
     slug: 'ultra-erect-pack-i',
@@ -328,6 +364,50 @@ export const products: Product[] = [
       'Part of the 60-day programme',
     ],
   },
+
+  // ── Hair loss ───────────────────────────────────────────────────────────
+  {
+    slug: 'finasteride',
+    name: 'Finasteride 1mg',
+    generic: 'Hair regrowth tablets',
+    tagline: 'One tablet a day. Stops hair loss in 83% of men.',
+    category: 'hair',
+    price: { kind: 'per-tablet', amount: 1.5 },
+    image: '/products/yellow-box.jpg',
+    badge: 'Most effective',
+    bullets: [
+      'Lowers DHT, the hormone behind male pattern baldness',
+      'Shown to stop hair loss in 83% of men',
+      'From SGD 1.50 per tablet on the 90-day supply',
+    ],
+  },
+  {
+    slug: 'minoxidil',
+    name: 'Minoxidil 5% Spray',
+    generic: 'Topical minoxidil, 80ml',
+    tagline: 'Seven sprays, twice a day. No prescription needed.',
+    category: 'hair',
+    price: { kind: 'one-time', amount: 75 },
+    image: '/products/control-spray.jpg',
+    bullets: [
+      'Enlarges follicles and extends the growth phase',
+      'Improves hair loss in 70% of men',
+      'Over the counter — order without a consult',
+    ],
+  },
+  {
+    slug: 'zesttee-hair-pack',
+    name: 'Hair Growth Pack',
+    tagline: 'The daily follicle pack. Feed what the medication protects.',
+    category: 'hair',
+    price: { kind: 'per-month', amount: 98 },
+    image: '/products/performance-pouch.jpg',
+    bullets: [
+      'Supports follicle strength, thickness and scalp health',
+      'Biotin · Saw Palmetto · Zinc · Marine Collagen',
+      'No prescription required — pairs with finasteride and minoxidil',
+    ],
+  },
 ]
 
 export const byCategory = (id: CategoryId) => products.filter((p) => p.category === id)
@@ -383,7 +463,10 @@ export const pillars = [
   },
   {
     n: '03',
-    title: 'Lab Testing',
-    body: 'Discreet home kits to track testosterone and the markers that actually move performance.',
+    title: 'Build Your Own Pack',
+    body: 'Choose the blends that match your goals and we pre-dose them into 30 daily packets.',
   },
 ]
+
+/** Category pages that live under /sg/sexual-health — the What We Treat menu. */
+export const sexualHealthCategories = categories.filter((c) => c.id !== 'hair')

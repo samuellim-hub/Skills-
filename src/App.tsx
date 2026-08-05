@@ -9,7 +9,12 @@ import Product from './pages/Product'
 import Assessment from './pages/Assessment'
 import BuildPack from './pages/BuildPack'
 import Supplement from './pages/Supplement'
+import Medication from './pages/Medication'
+import HairLoss from './pages/HairLoss'
+import Community from './pages/Community'
+import SitemapPage from './pages/Sitemap'
 import { bySlug, getCategory } from './data/catalog'
+import { medicationBySlug } from './data/medications'
 
 const EASE = [0.16, 1, 0.3, 1] as const
 
@@ -36,9 +41,19 @@ function ScrollManager() {
  */
 function CategoryOrProduct() {
   const { slug = '' } = useParams()
+  // Medications get the direct-checkout template, not the generic product page.
+  if (medicationBySlug(slug)) return <Medication slug={slug} />
   if (getCategory(slug)) return <Category slug={slug} />
   if (bySlug(slug)) return <Product slug={slug} />
   return <Home />
+}
+
+/** Hair loss sits at its own top-level path but resolves the same two shapes. */
+function HairLossDetail() {
+  const { slug = '' } = useParams()
+  if (medicationBySlug(slug)) return <Medication slug={slug} />
+  if (bySlug(slug)) return <Product slug={slug} />
+  return <HairLoss />
 }
 
 function SupplementRoute() {
@@ -67,6 +82,10 @@ export default function App() {
               <Route path="/sg/sexual-health" element={<Home />} />
               <Route path="/sg/assessment" element={<Assessment />} />
               <Route path="/sg/build-your-own-pack" element={<BuildPack />} />
+              <Route path="/sg/community" element={<Community />} />
+              <Route path="/sg/sitemap" element={<SitemapPage />} />
+              <Route path="/sg/hair-loss" element={<HairLoss />} />
+              <Route path="/sg/hair-loss/:slug" element={<HairLossDetail />} />
               <Route path="/sg/supplements/:slug" element={<SupplementRoute />} />
               <Route path="/sg/sexual-health/:slug" element={<CategoryOrProduct />} />
               <Route path="*" element={<Home />} />

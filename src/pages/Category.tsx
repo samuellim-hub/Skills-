@@ -3,6 +3,7 @@ import { Link, Navigate } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { byCategory, getCategory, type Product } from '../data/catalog'
 import Reveal from '../components/Reveal'
+import SmartImage from '../components/SmartImage'
 import ProductCard from '../components/ProductCard'
 import Accordion from '../components/Accordion'
 import TrustBar from '../components/TrustBar'
@@ -159,10 +160,14 @@ export default function Category({ slug }: { slug: string }) {
             className="relative mx-auto w-full max-w-[500px]"
           >
             <div className="frame-ink aspect-[4/3.2] overflow-hidden">
-              <img
-                src={category.image}
+              <SmartImage
+                remote={category.remoteImage}
+                fallback={category.image}
                 alt={category.name}
-                className="h-full w-full object-contain p-7"
+                loading="eager"
+                className={`h-full w-full ${
+                  category.remoteImage ? 'object-cover' : 'object-contain p-7'
+                }`}
               />
             </div>
             {category.stat && (

@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
-import { categories } from '../data/catalog'
+import { categories, categoryPath } from '../data/catalog'
 import { announcement, primaryLinks, promo, utilityLinks, type NavLink as TNavLink } from '../data/nav'
 import { Bag, Chevron, Close, Menu, Search, Star, User } from './icons'
 
@@ -109,7 +109,7 @@ function MegaPanel() {
       transition={{ duration: 0.3, ease: EASE }}
       className="absolute inset-x-0 top-full z-50 border-y-2 border-ink bg-white"
     >
-      <div className="shell grid grid-cols-5 gap-5 py-8">
+      <div className="shell grid grid-cols-3 gap-5 py-8 lg:grid-cols-6">
         {categories.map((c, i) => (
           <motion.div
             key={c.id}
@@ -117,7 +117,7 @@ function MegaPanel() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.38, ease: EASE, delay: 0.04 * i }}
           >
-            <Link to={`/sg/sexual-health/${c.id}`} className="group/tile block">
+            <Link to={categoryPath(c)} className="group/tile block">
               {/* White interior: the packs are shot on white, so a yellow ground
                   either shows a hard seam or (with multiply) stains them yellow. */}
               <div className="mb-3 aspect-[4/3] overflow-hidden border-2 border-ink bg-white">
@@ -158,12 +158,14 @@ export default function Nav() {
         onMouseLeave={() => setOpen(null)}
       >
         <div className="shell">
-          <div className="flex h-[60px] items-center justify-between gap-6">
+          <div className="flex h-[60px] items-center justify-between gap-4 xl:gap-6">
             <Link to="/" className="shrink-0" aria-label="Zesttee home">
               <span className="text-[19px] font-bold uppercase tracking-[0.24em] text-ink">Zesttee</span>
             </Link>
 
-            <nav className="hidden items-center gap-7 lg:flex">
+            {/* The link row carries eight items, so it has to give ground before
+                the icon cluster does — hence min-w-0 and a tighter lg gap. */}
+            <nav className="hidden min-w-0 items-center gap-3.5 lg:flex xl:gap-6">
               {primaryLinks.map((l) => {
                 const hasPanel = l.mega || !!l.children
                 return (
@@ -171,7 +173,7 @@ export default function Nav() {
                     <NavLink
                       to={l.to}
                       className={({ isActive }) =>
-                        `flex items-center gap-1 whitespace-nowrap text-[12px] font-semibold uppercase tracking-[0.09em] transition-colors duration-200 ${
+                        `flex items-center gap-1 whitespace-nowrap text-[11px] font-semibold uppercase tracking-[0.04em] transition-colors duration-200 xl:text-[12px] xl:tracking-[0.09em] ${
                           isActive ? 'text-ink' : 'text-ink-600 hover:text-ink'
                         }`
                       }
@@ -192,7 +194,7 @@ export default function Nav() {
               })}
             </nav>
 
-            <div className="flex items-center gap-2">
+            <div className="flex shrink-0 items-center gap-2">
               <button
                 className="hidden h-9 w-9 items-center justify-center p-2 text-ink-600 transition-colors hover:text-ink sm:flex"
                 aria-label="Search"
@@ -249,7 +251,7 @@ export default function Nav() {
                   >
                     {l.label}
                   </Link>
-                  {(l.mega ? categories.map((c) => ({ label: c.name, to: `/sg/sexual-health/${c.id}` })) : l.children)?.map(
+                  {(l.mega ? categories.map((c) => ({ label: c.name, to: categoryPath(c) })) : l.children)?.map(
                     (c) => (
                       <Link
                         key={c.label}

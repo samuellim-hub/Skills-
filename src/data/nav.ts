@@ -33,6 +33,18 @@ export const primaryLinks: NavLink[] = [
   },
   { label: 'What We Treat', to: '/sg/sexual-health/ed', mega: true },
   {
+    label: 'Medication',
+    to: '/sg/sexual-health/sildenafil',
+    children: [
+      { label: 'Sildenafil', to: '/sg/sexual-health/sildenafil', note: 'Generic Viagra · from SGD 8.25/tablet' },
+      { label: 'Cialis', to: '/sg/sexual-health/cialis', note: 'Up to 36 hours · SGD 9.60/tablet' },
+      { label: 'Generic Cialis', to: '/sg/sexual-health/generic-cialis', note: 'Same molecule · SGD 5.64/tablet' },
+      { label: 'Spedra', to: '/sg/sexual-health/spedra', note: 'Fastest onset · from SGD 28.50/tablet' },
+      { label: 'Levitra', to: '/sg/sexual-health/levitra', note: 'Best for diabetics · from SGD 22/tablet' },
+      { label: 'Priligy', to: '/sg/sexual-health/priligy', note: 'For PE · from SGD 21/tablet' },
+    ],
+  },
+  {
     label: 'Our Programs',
     to: '/sg/sexual-health/ultra-erect-pack-i',
     children: [
@@ -49,9 +61,19 @@ export const primaryLinks: NavLink[] = [
       { label: 'Ultra Performance Pack', to: '/sg/sexual-health/zesttee-ultra-performance-pack', note: 'SGD 188/mth · 32 proven ingredients' },
       { label: 'Performance Pack', to: '/sg/sexual-health/zesttee-performance-pack', note: 'SGD 90/mth · Erection and stamina' },
       { label: 'Testosterone Pack', to: '/sg/sexual-health/zesttee-testosterone-pack', note: 'SGD 139/mth · Energy, drive and mood' },
-      { label: 'Control Pack', to: '/sg/sexual-health/zesttee-control-pack', note: 'Calm the mind, extend the moment' },
+      { label: 'Control Pack', to: '/sg/sexual-health/zesttee-control-pack', note: 'SGD 84/mth · Calm the mind, extend the moment' },
       { label: 'Prostate Pack', to: '/sg/sexual-health/zesttee-prostate-pack', note: 'SGD 108/mth · Essential care over 40' },
       { label: 'Single blends', to: '/sg/supplements/controlx', note: 'ControlX, Super Charge, Testosterone and more' },
+    ],
+  },
+  {
+    label: 'Men’s Hair Loss',
+    to: '/sg/hair-loss',
+    children: [
+      { label: 'Hair loss overview', to: '/sg/hair-loss', note: 'What is actually happening up there' },
+      { label: 'Finasteride 1mg', to: '/sg/hair-loss/finasteride', note: 'Stops hair loss in 83% of men' },
+      { label: 'Minoxidil 5% spray', to: '/sg/hair-loss/minoxidil', note: 'SGD 75 · no prescription needed' },
+      { label: 'Hair Growth Pack', to: '/sg/hair-loss/zesttee-hair-pack', note: 'SGD 98/mth · daily follicle support' },
     ],
   },
   { label: 'Build Your Own Pack', to: '/sg/build-your-own-pack' },
@@ -60,7 +82,7 @@ export const primaryLinks: NavLink[] = [
 /** Black utility bar above the main nav. */
 export const utilityLinks: NavChild[] = [
   { label: 'Get Started', to: '/sg/assessment' },
-  { label: 'Our Community', to: '/sg/sexual-health#reviews' },
+  { label: 'Our Community', to: '/sg/community' },
 ]
 
 export const announcement = {
@@ -90,3 +112,52 @@ export const socialProof = {
   customersLabel: 'customers served',
   trustLine: 'Trusted by 10,000+ customers over 22 years',
 }
+
+/**
+ * The footer link architecture, mirroring the live site's columns. Every entry
+ * resolves to a real route, so the footer and the sitemap never drift apart.
+ */
+export const footerColumns: { title: string; links: NavChild[] }[] = [
+  {
+    title: 'Get Started',
+    links: [
+      { label: 'Free assessment', to: '/sg/assessment' },
+      { label: 'Men’s Sexual Health', to: '/sg/sexual-health' },
+      { label: 'Men’s Hair Loss', to: '/sg/hair-loss' },
+      { label: 'Build Your Own Pack', to: '/sg/build-your-own-pack' },
+    ],
+  },
+  {
+    title: 'What We Treat',
+    links: [
+      { label: 'Erectile Dysfunction', to: '/sg/sexual-health/ed' },
+      { label: 'Premature Ejaculation', to: '/sg/sexual-health/pe' },
+      { label: 'Men’s Hair Loss', to: '/sg/hair-loss' },
+      { label: 'Testosterone', to: '/sg/sexual-health/testosterone' },
+      { label: 'Prostate', to: '/sg/sexual-health/prostate' },
+      { label: 'Size & Enlargement', to: '/sg/sexual-health/size' },
+    ],
+  },
+  {
+    title: 'Medication',
+    links: [
+      { label: 'Sildenafil', to: '/sg/sexual-health/sildenafil' },
+      { label: 'Cialis', to: '/sg/sexual-health/cialis' },
+      { label: 'Generic Cialis', to: '/sg/sexual-health/generic-cialis' },
+      { label: 'Spedra', to: '/sg/sexual-health/spedra' },
+      { label: 'Levitra', to: '/sg/sexual-health/levitra' },
+      { label: 'Priligy', to: '/sg/sexual-health/priligy' },
+      { label: 'Finasteride', to: '/sg/hair-loss/finasteride' },
+      { label: 'Minoxidil', to: '/sg/hair-loss/minoxidil' },
+    ],
+  },
+  {
+    title: 'Learn More',
+    links: [
+      { label: 'Our Community', to: '/sg/community' },
+      { label: 'Our Approach', to: '/sg/sexual-health#how-it-works' },
+      { label: 'Our Science', to: '/sg/supplements/controlx' },
+      { label: 'Sitemap', to: '/sg/sitemap' },
+    ],
+  },
+]

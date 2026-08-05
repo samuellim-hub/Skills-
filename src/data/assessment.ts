@@ -30,6 +30,7 @@ export const questions: Question[] = [
       { id: 'testosterone', label: 'Energy & drive', note: 'Low motivation, low libido, flat mood' },
       { id: 'prostate', label: 'Prostate & urination', note: 'Flow, frequency, getting up at night' },
       { id: 'size', label: 'Size & fullness', note: 'Girth and length' },
+      { id: 'hair', label: 'Hair loss', note: 'A receding hairline or thinning crown' },
     ],
   },
   {
@@ -88,6 +89,7 @@ const recommendationMap: Record<CategoryId, { fast: string[]; natural: string[] 
   testosterone: { fast: [], natural: ['zesttee-testosterone-pack'] },
   prostate: { fast: [], natural: ['zesttee-prostate-pack'] },
   size: { fast: [], natural: ['zesttee-am-size-pack'] },
+  hair: { fast: ['finasteride', 'minoxidil'], natural: ['zesttee-hair-pack'] },
 }
 
 export type Answers = Record<string, string[]>

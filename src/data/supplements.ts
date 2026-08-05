@@ -168,7 +168,7 @@ export const supplements: Supplement[] = [
       },
       {
         q: 'How do I know if my testosterone is actually low?',
-        a: 'Guessing is the common mistake. A home lab test measures it directly, and the free assessment will tell you whether testing is the sensible first step for your symptoms.',
+        a: 'Guessing is the common mistake. The free assessment walks through the symptoms that actually track with low testosterone — energy, drive, mood, recovery — and a doctor will tell you whether it is worth investigating further.',
       },
     ],
   },

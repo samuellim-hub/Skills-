@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { formatPrice, priceUnit, type Product } from '../data/catalog'
+import { formatPrice, priceUnit, productPath, type Product } from '../data/catalog'
 import { Arrow } from './icons'
 
 export default function ProductCard({ product, index = 0 }: { product: Product; index?: number }) {
@@ -15,7 +15,7 @@ export default function ProductCard({ product, index = 0 }: { product: Product; 
       className="group h-full"
     >
       <Link
-        to={`/sg/sexual-health/${product.slug}`}
+        to={productPath(product)}
         className="card-hover flex h-full flex-col overflow-hidden rounded-[3px] border border-hair bg-white"
       >
         <div className="relative aspect-[4/3] overflow-hidden bg-canvas">

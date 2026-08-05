@@ -31,7 +31,7 @@ function UtilityBar() {
     <div className="border-t border-white/10 bg-ink">
       <div className="shell flex h-8 items-center justify-between">
         {/* Secondary links would wrap on narrow screens — the drawer carries them there */}
-        <nav className="hidden items-center gap-6 sm:flex">
+        <nav className="hidden shrink-0 items-center gap-6 whitespace-nowrap sm:flex">
           {utilityLinks.map((l) => (
             <Link
               key={l.label}
@@ -42,9 +42,9 @@ function UtilityBar() {
             </Link>
           ))}
         </nav>
-        <div className="flex w-full items-center justify-end gap-4">
+        <div className="ml-auto flex shrink-0 items-center gap-4 whitespace-nowrap">
           <Link
-            to="/sg/sexual-health#assessment"
+            to="/sg/assessment"
             className="text-[10.5px] font-semibold uppercase tracking-[0.14em] text-white/60 transition-colors duration-200 hover:text-white"
           >
             Dashboard
@@ -262,7 +262,7 @@ export default function Nav() {
                   )}
                 </div>
               ))}
-              <Link to="/sg/sexual-health#assessment" className="btn-primary !mt-5 w-full">
+              <Link to="/sg/assessment" className="btn-primary !mt-5 w-full">
                 Start free assessment
               </Link>
             </div>

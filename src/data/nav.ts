@@ -23,12 +23,12 @@ export const primaryLinks: NavLink[] = [
   { label: 'Home', to: '/' },
   {
     label: 'Get Started',
-    to: '/sg/sexual-health#assessment',
+    to: '/sg/assessment',
     children: [
-      { label: 'Free assessment', to: '/sg/sexual-health#assessment', note: 'Five minutes, fully online' },
+      { label: 'Free assessment', to: '/sg/assessment', note: 'Five minutes, fully online' },
       { label: 'How it works', to: '/sg/sexual-health#how-it-works', note: 'Assess, consult, receive' },
       { label: 'Talk to a doctor', to: '/sg/sexual-health#how-it-works', note: 'Licensed Singapore telehealth' },
-      { label: 'First-time offer', to: '/sg/sexual-health#assessment', note: '$8 coupon, no minimum spend' },
+      { label: 'First-time offer', to: '/sg/assessment', note: '$8 coupon, no minimum spend' },
     ],
   },
   { label: 'What We Treat', to: '/sg/sexual-health/ed', mega: true },
@@ -53,18 +53,18 @@ export const primaryLinks: NavLink[] = [
       { label: 'Prostate Pack', to: '/sg/sexual-health/prostate-pack', note: 'Essential care over 40' },
     ],
   },
-  { label: 'Build Your Own Pack', to: '/sg/sexual-health#assessment' },
+  { label: 'Build Your Own Pack', to: '/sg/build-your-own-pack' },
 ]
 
 /** Black utility bar above the main nav. */
 export const utilityLinks: NavChild[] = [
-  { label: 'Get Started', to: '/sg/sexual-health#assessment' },
+  { label: 'Get Started', to: '/sg/assessment' },
   { label: 'Our Community', to: '/sg/sexual-health#reviews' },
 ]
 
 export const announcement = {
   text: 'Get free energy packs & newsletter — sign up now',
-  to: '/sg/sexual-health#assessment',
+  to: '/sg/assessment',
 }
 
 export const promo = {
@@ -74,7 +74,7 @@ export const promo = {
 
 export const navCta = {
   label: 'Free assessment',
-  to: '/sg/sexual-health#assessment',
+  to: '/sg/assessment',
 }
 
 export const contact = {

@@ -56,7 +56,7 @@ function Hero() {
             transition={{ duration: 0.8, ease: EASE, delay: 0.28 }}
             className="mt-9 flex flex-col gap-3 sm:flex-row"
           >
-            <Link to="/sg/sexual-health#assessment" className="btn-primary group">
+            <Link to="/sg/assessment" className="btn-primary group">
               Start free assessment
               <span className="h-4 w-4 transition-transform duration-500 ease-zest group-hover:translate-x-1">
                 <Arrow />
@@ -325,7 +325,7 @@ function AssessmentCTA() {
                 you need &mdash; nothing you don&rsquo;t.
               </p>
               <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-                <Link to="/sg/sexual-health#assessment" className="btn-primary">
+                <Link to="/sg/assessment" className="btn-primary">
                   Start free assessment
                 </Link>
                 <a href="https://wa.me/6588899378" className="btn-ghost">

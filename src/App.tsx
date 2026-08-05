@@ -6,6 +6,8 @@ import Footer from './components/Footer'
 import Home from './pages/Home'
 import Category from './pages/Category'
 import Product from './pages/Product'
+import Assessment from './pages/Assessment'
+import BuildPack from './pages/BuildPack'
 import { bySlug, getCategory } from './data/catalog'
 
 const EASE = [0.16, 1, 0.3, 1] as const
@@ -57,6 +59,8 @@ export default function App() {
             <Routes location={location}>
               <Route path="/" element={<Home />} />
               <Route path="/sg/sexual-health" element={<Home />} />
+              <Route path="/sg/assessment" element={<Assessment />} />
+              <Route path="/sg/build-your-own-pack" element={<BuildPack />} />
               <Route path="/sg/sexual-health/:slug" element={<CategoryOrProduct />} />
               <Route path="*" element={<Home />} />
             </Routes>

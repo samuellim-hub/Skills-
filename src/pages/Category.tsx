@@ -134,7 +134,7 @@ export default function Category({ slug }: { slug: string }) {
               transition={{ duration: 0.8, ease: EASE, delay: 0.28 }}
               className="mt-9 flex flex-col gap-3 sm:flex-row"
             >
-              <Link to="/sg/sexual-health#assessment" className="btn-primary">
+              <Link to="/sg/assessment" className="btn-primary">
                 Start free assessment
               </Link>
               <a href="https://wa.me/6588899378" className="btn-ghost">

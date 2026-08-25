@@ -1,0 +1,61 @@
+rank,business_name,category,segment_fit,website,phone,email,outlets_approx,notes,source,verified_status
+1,A.M Aesthetics (Accrelist),Aesthetic clinic chain,High,https://amaesthetics.com.sg,+65 8866 3341,enquiries@amaesthetics.com.sg,8,SGX-listed parent; marketing enquiry line,Official site / BTL,partial
+2,Become Aesthetics Clinic,Aesthetic clinic chain,High,https://www.becomeaesthetics.com.sg,+65 8100 6660,enquiry@becomeaesthetics.com.sg,12,Multi-outlet MOH aesthetic chain,Official site,partial
+3,ClearSK Aesthetics,Aesthetic clinic chain,High,https://www.clearsk.com.sg,+65 9710 8808,enquiry@clearskincentre.com,5,Multi-outlet ClearSK brand,BTL / public,partial
+4,Elements Wellness Group,Spa / salon / wellness group,High,https://elementswellnessgroup.com,+65 6737 3772,ask@elements.com.sg,5,ION Centrepoint 313; corporate Toa Payoh,Official site,partial
+5,Erabelle,Beauty / facial chain,High,https://erabelle.com,+65 6383 3323,mktg@erabelle.com,6,HQ Quartz Industrial Building; marketing email,Public records,partial
+6,EstheClinic Singapore,Aesthetic / beauty clinic chain,High,https://www.estheclinic.com.sg,+65 8809 4706,enquiry@estheclinic.com.sg,5,WhatsApp 3129 0016; French non-invasive aesthetics; Multi-outlet French facial/aesthetic clinics; public enquiry email,Official site,partial
+7,Healthsprings Aesthetics,Aesthetic / medispa chain,High,https://www.healthspringsaesthetics.com.sg,+65 9088 8775,aesthetics@healthsprings.com.sg,3,Orchard Woodleigh Bukit Panjang; Public aesthetics@ inbox,BTL / Official site / BTL,partial
+8,Jean Yip Group,Beauty salon / facial group,High,https://jeanyipgroup.com,+65 6846 2285,marketing@jeanyipgroup.com,20,HQ 50 Kaki Bukit Place; appointments +65 6841 7481; HQ marketing enquiry; multi-brand beauty/hair/facial chain,Official site / Official site / Jean Yip offers,partial
+9,Kenko Wellness Spa,Wellness spa chain,High,https://www.kenko.com.sg,+65 6737 0010,info@kenko.com.sg,5,Multi-mall wellness; Public info@ from site,Public listings / Official site,partial
+10,Mirage Aesthetic,Aesthetic / facial centre chain,High,https://www.mirageaesthetic.com,+65 6262 3358,customersupport@mirageaesthetic.com,4,Raffles City Westgate Scotts VivoCity; Multi-outlet; public customersupport@,BeautyInsider / Official contact page,partial
+11,Natureland,Wellness spa chain,High,https://natureland.com.sg,+65 8907 6780,info@natureland.com.sg,15,Mass-market spa; corporate Suntec; Natureland Spa Premium; public info email,Official site / Official contact page,partial
+12,ONLY Aesthetics,Aesthetic clinic chain,High,https://onlyaesthetics.sg,+65 6220 4434,hello@onlyaesthetics.sg,6,Body sculpting packages; island outlets; Multi-outlet ONLY Clinic group,Official site,partial
+13,SkinLab The Medical Spa,Medical spa / facial chain,High,https://skinlabmedspa.com,+65 6235 3246,contact@skinlabmedspa.com,10,SL Aesthetic Group; medical-grade facial chain,Official site,partial
+14,SL Aesthetic Clinic,Aesthetic clinic chain,High,https://slclinic.com.sg,+65 9850 7112,contact@slclinic.com.sg,10,Corporate +65 6741 4558; parent of SkinLab TrichoLab; 10-outlet group; public contact@,Official site / BTL / Official contact page / BTL,partial
+15,Spa Esprit Group,Beauty / spa group,High,https://www.spaespritgroup.com,+65 6479 0070,customercare@spa-esprit.com,15,Spa Esprit Browhaus Strip Beauty Emporium; Holding co; brand sites + info@spaesprit.com,Official site / Spa Esprit site,partial
+16,V Medical Aesthetics Group,Aesthetic clinic chain,High,https://vaestheticsclinic.com.sg,+65 8960 9880,enquiry@vaestheticsclinic.com.sg,21,Largest island-wide aesthetic chain; strong consumer acquisition; Large multi-outlet chain; public enquiry@,Official site,partial
+17,cAL,Aesthetic / beauty clinic,High,https://cal.sg/,+65 8721 0028,connect@cal.sg,1,From BTL SG provider directory; Medical spa chain; public contact email,BTL Aesthetics SG providers / Public directories / Facebook,partial
+18,IDS Aesthetics / IDS Clinic (JYSK),Aesthetic / beauty clinic group,High,https://www.idsaesthetics.com,+65 6450 3555,enquiries@idsaesthetics.com,2,Orchard + Novena,Official site,partial
+19,AsterSpring (OSIM),Facial spa chain,High,https://www.asterspring.com,+65 6753 6330,customerservice@asterspring.com,10,Facial spa chain under OSIM; public customerservice@; Facial spa chain; public customerservice@,Official site,partial
+20,Cheryl W,Beauty / facial chain (Jean Yip),High,https://jeanyipgroup.com,,marketing@jeanyipgroup.com,10,Jean Yip Group brand; route via JY marketing,Jean Yip Group,partial
+21,Skin Labo Singapore,Facial / skincare chain,High,https://www.skinlabosingapore.com,+65 6694 3678,,11,Multi-outlet facial chain (distinct from SkinLab),Official posts,partial
+22,MODE Medical Clinic,Aesthetic medical clinic,High,https://www.modemedicalclinic.com.sg,+65 6737 4964,,2,Orchard + JEM medical aesthetics; MODE Medical; verify marketing contacts,Official site,partial
+23,MODE Aesthetics,Aesthetic centre chain,High,https://www.modeaesthetics.com.sg,+65 6737 4964,,7,Laser facial fat freeze hair removal; sister MODE Medical; Related MODE brand; verify contacts,Official site,partial
+24,SENZE Boutique Spa (Senze Salus),Facial spa,High,https://www.senzesalus.com,+65 6336 4880,,1,Formerly SK-II Boutique Spa; flagship facial spa — verify BD contacts,Official site,partial
+25,Joyre Medispa / Joyre TCMedi Spa,Medispa / aesthetic spa chain,High,https://www.joyre.com.sg,,,5,Multi-outlet medispa; verify HQ marketing contacts,Fresha / public listings,name_only
+26,Mary Chia Wellness & Lifestyle,Beauty / wellness chain,High,https://www.marychia.com,,,10,Listed beauty/wellness group; verify HQ contacts,Public listings,name_only
+27,Browhaus (Spa Esprit),Brow / lash salon chain,Medium-High,https://www.spaespritgroup.com/browhaus,+65 6479 0070,customercare@spa-esprit.com,12,Pitch via Spa Esprit Group HQ,Official site,partial
+28,Strip (Spa Esprit),Waxing / beauty salon chain,Medium-High,https://www.spaespritgroup.com/strip,+65 6479 0070,customercare@spa-esprit.com,15,Pitch via Spa Esprit Group HQ,Official site,partial
+29,SYY Clinic,Aesthetic clinic group,Medium-High,http://syy.com,+65 6738 6771,contactus@syy.com,3,Pioneer aesthetic group,healthcare.com.sg,partial
+30,Allure Plastic Surgery,Plastic surgery / aesthetics,Medium-High,https://www.allureplasticsurgery.sg,+65 6734 9988,info@allureplasticsurgery.sg,1,Wisma Atria; public info@ from contact page,Official contact page,partial
+31,Astria Medical Aesthetics,Aesthetic clinic,Medium-High,https://www.astria.com.sg,+65 8113 6578,hello@astria.com.sg,1,Lazada One Bras Basah; Public enquiries@ from official site,Sassy Mama / Official site / Sassy Mama,partial
+32,Dream Aesthetics & Plastic Surgery,Plastic surgery / aesthetics,Medium-High,https://www.dreamplasticsurgery.com,+65 6871 8888,info@dreamplasticsurgery.com,1,Paragon; public info@ email,Public directory / official,partial
+33,DRx Medical Aesthetic Clinic and Medispa,Aesthetic / medispa,Medium-High,https://www.drx.com.sg,+65 6733 1555,info@drxmedispa.com,1,Established medispa brand,BTL,partial
+34,Halley Medical Aesthetics,Aesthetic clinic,Medium-High,https://halley.com.sg,+65 6737 8233,info@halley.com.sg,1,orchardgateway face+body,Official site / BTL,partial
+35,Hermetise Singapore,Anti-aging spa / facial,Medium-High,https://www.hermetise.com.sg,+65 8940 0129,info@hermetise.com.sg,2,Millenia Walk + Raffles City,Official site,partial
+36,Ikeda Spa,Japanese spa,Medium-High,https://www.ikedaspa.com,+65 6469 8080,info@ikedaspa.com,2,Bukit Timah Japanese onsen spa,Official site,partial
+37,Kowayo Aesthetic Clinic,Aesthetic clinic / medispa,Medium-High,https://kowayo.com,+65 6884 4280,clinic@kowayo.com,1,Est. 2014; public clinic@ from site,Official site,partial
+38,Veritas Medical Aesthetics,Aesthetic clinic,Medium-High,https://veritas.com.sg,+65 6283 3885,ask@veritas.com.sg,1,Capitol Singapore; public ask@ email from directory,Official / Express Business Directory,partial
+39,W Aesthetic Plastic Surgery,Plastic surgery / aesthetics,Medium-High,https://www.waesthetics.com,+65 6570 2528,drwong@waesthetics.com,1,Public clinic email listed on site (doctor practice inbox),Official site,partial
+40,Yunomori Onsen & Spa,Onsen / spa,Medium-High,https://yunomorisg.com,+65 6386 4126,info@yunomorionsen.com.sg,1,Kallang Wave Mall,Official site,partial
+41,Edwin Lim Medical Aesthetic Clinic,Aesthetic clinic,Medium-High,https://edwinlimclinic.sg,+65 6904 2218,hello@edwinlimclinic.sg,2,Orchard + Changi City Point; Frequently ranked; verify public inbox; Public hello@ from site,Directories / Certified Aesthetic directory / Official site,partial
+42,Ensoul Medical Clinic,Aesthetic / skin clinic,Medium-High,https://ensoulclinic.com,+65 6836 2833,info@ensoulclinic.com,1,International Building Orchard,Directories / Sassy Mama / Official site / Sassy Mama,partial
+43,Amaris B. Clinic,Aesthetic / body sculpting clinic,Medium-High,https://www.amaris-b.com,+65 6536 4211,customer@amaris-b.com,1,Dr Ivan Puah; Arab Street. Email not confirmed publicly — phone listed on site,Official site,partial
+44,Svenson Hair Centres,Hair wellness chain,Medium-High,https://www.svenson.com.sg,,enquiry@svensonhair.com.sg,5,Hair-loss consumers,Directories / Official site,partial
+45,illumia Medical,Aesthetic clinic,Medium-High,https://illumiamedical.com,,im@klhealth.sg,1,Wheelock Place,Directories / Sassy Mama / Official site,partial
+46,M-Aesthetic Clinic,Aesthetic clinic,Medium-High,https://www.m-aesthetic.com.sg,,enquiry@m-aesthetic.com.sg,1,Novena Medical Center,Directories / Sassy Mama / Official site,partial
+47,TrichoLab (SL Aesthetic Group),Hair restoration,Medium-High,,,contact@slclinic.com.sg,1,Pitch via SL Aesthetic Group,SL Aesthetic Group,partial
+48,Chrysalis Spa,Facial spa / wellness,Medium-High,https://chrysalis.com.sg,+65 6481 9270,,3,AMK Hub / Jurong Point / Centrepoint facial spa chain,Official site,partial
+49,Cienna Aesthetics,Aesthetic clinic,Medium-High,https://www.ciennaaesthetics.com.sg,+65 6518 4826,,1,Killiney / Somerset,Sassy Mama,partial
+50,Emberwood Aesthetics,Aesthetic clinic,Medium-High,https://www.emberwoodaesthetics.com,+65 8029 7713,,1,Wheelock Place,Sassy Mama,partial
+51,IN Eternity Clinic,Aesthetic clinic,Medium-High,https://www.ineternityclinic.com,+65 8815 3008,,1,Pacific Plaza Scotts,Sassy Mama,partial
+52,Mirae Medical Aesthetics,Aesthetic clinic,Medium-High,https://www.miraeaesthetics.sg,+65 8971 3116,,1,Parkroyal Collection Marina Bay,Sassy Mama,partial
+53,Balik Kampung Spa,Day spa,Medium-High,,+65 9830 9824,,1,High review volume,Directories,partial
+54,Shakura Beauty,Facial / pigmentation beauty chain,Medium-High,https://www.shakura.com.sg,+65 6692 1551,,5,Pigmentation-focused beauty centres; verify contacts,Public listings,partial
+55,The Chelsea Clinic,Aesthetic clinic,Medium-High,https://chelseaclinic.com.sg,+65 9821 0508,,1,Ngee Ann City; SBC Medical Group,Directories,partial
+56,Bioskin,Facial / body beauty chain,Medium-High,https://www.bioskin.com.sg,,,5,Face/body/scalp treatment chain; verify contacts,Public listings,name_only
+57,Healing Touch Spa,Wellness spa,Medium-High,https://www.healingtouch.com.sg,,,3,Multi-location therapeutic spa,Directories,partial
+58,Perfect Medical Health & Beauty,Beauty / facial chain,Medium-High,https://www.perfectmedical.com.sg,,,3,HK-origin beauty brand in SG; verify contacts,Public listings,name_only
+59,TK TrichoKare,Hair / scalp wellness chain,Medium-High,https://www.trichokare.com,,,5,Hair & scalp consumers,Directories,partial
+60,Samsara Wellness,Wellness spa,Medium-High,https://www.samsarawellness.com.sg,,,1,,Directories,partial

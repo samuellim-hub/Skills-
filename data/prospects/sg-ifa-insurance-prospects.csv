@@ -1,0 +1,130 @@
+rank,business_name,category,segment_fit,website,phone,email,outlets_approx,notes,source,verified_status
+1,AIA Financial Advisers Private Limited,Licensed financial adviser (MAS),High,https://www.aiafa.com.sg,+65 62488000,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+2,AIA Singapore,Life insurer (agency channel),High,https://www.aia.com.sg,+65 6248 8000,,,Insurer HQ; large tied-agent / FA ecosystem — market B2C wealth/lifestyle lists to agency leaders,Official site / MAS,partial
+3,Alpha Wealth Financial Advisers Pte. Ltd.,Licensed financial adviser (MAS),High,https://www.awfa.com.sg,+65 65090225,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+4,Avallis Financial Pte. Ltd.,Licensed financial adviser (MAS),High,http://www.avallis.com,+65 62205333,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+5,Financial Alliance Pte Ltd,Licensed financial adviser (MAS),High,http://WWW.FA.COM.SG,+65 62221889,feedback@fa.com.sg,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+6,finexis advisory Pte. Ltd.,Licensed financial adviser (MAS),High,https://www.finexis.com.sg,+65 63415300,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+7,Great Eastern Financial Advisers Private Limited,Licensed financial adviser (MAS),High,http://www.greateasternfa.com.sg,+65 62482121,contact_us@greateasternfa.com.sg,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+8,Great Eastern Life Assurance,Life insurer (agency channel),High,https://www.greateasternlife.com,+65 6248 2211,,,Insurer HQ + GEFA; company-level list marketing,Official site,partial
+9,GYC Financial Advisory Pte Ltd,Licensed financial adviser (MAS),High,http://WWW.GYC.COM.SG,+65 64309595,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+10,Income Insurance Limited,Life/general insurer (agency channel),High,https://www.income.com.sg,+65 6788 1777,,,Formerly NTUC Income; agency + Income Advisory FA,Official site,partial
+11,Insurance Market Singapore,Digital insurance comparison,High,,,,1,Personal-lines comparison / lead channel; company-level not individual agents,Industry roundup,name_only
+12,IPP Financial Advisers Pte. Ltd.,Licensed financial adviser (MAS),High,http://www.ippfa.com,+65 65118800,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+13,Manulife Financial Advisers Pte. Ltd.,Licensed financial adviser (MAS),High,http://www.manulifefa.com.sg,+65 68072250,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+14,Manulife Singapore,Life insurer (agency channel),High,https://www.manulife.com.sg,+65 6833 8188,,,Insurer + Manulife FA; agency/lead buyers,Official site,partial
+15,MoneySmart Financial (comparison / lead channel),Insurtech / comparison marketplace,High,https://www.moneysmart.sg,,,1,Consumer finance marketplace — competitor-adjacent but buys/partners on leads,Public brand,name_only
+16,Professional Investment Advisory Services Pte Ltd,Licensed financial adviser (MAS),High,https://pias.sg/,+65 63725700,enquiry@pias.sg,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+17,PromiseLand Financial Advisory Pte. Ltd.,Licensed financial adviser (MAS),High,http://www.promiseland.com.sg,+65 65054100,enquiries@promiseland.com.sg,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+18,Providend Ltd,Fee-only financial adviser,High,https://www.providend.com,+65 6309 2488,,1,"Fee-only FA; MAS exempt FA / CMS — company HQ, not individual agents",MAS FID / Official site,partial
+19,Prudential Assurance Company Singapore,Life insurer (agency channel),High,https://www.prudential.com.sg,+65 1800 333 0333,,,Insurer HQ + Prudential FA arm; agency recruitment & lead gen buyers,Official site,partial
+20,Prudential Financial Advisers Singapore Pte. Ltd.,Licensed financial adviser (MAS),High,http://www.prudentialfa.com.sg,+65 63330333,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+21,Ray Alliance Financial Advisers Pte. Ltd.,Licensed financial adviser (MAS),High,,+65 63235323,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+22,Singlife (Singapore Life Ltd),Life insurer (agency channel),High,https://singlife.com,+65 6827 9988,,,Insurer + Singlife FA; digital + agency distribution,Official site,partial
+23,Singlife Financial Advisers Pte. Ltd.,Licensed financial adviser (MAS),High,https://singlifefa.com/,+65 68279980,contactus@singlifefa.com,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+24,SingSaver,Insurtech / comparison marketplace,High,https://www.singsaver.com.sg,,,1,Consumer comparison / lead marketplace,Public brand,name_only
+25,Synergy Financial Advisers Ltd.,Licensed financial adviser (MAS),High,http://www.synergy.com.sg,+65 66541881,customercare@synergy.com.sg,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+26,Abacare Singapore Pte Ltd,Insurance broker,Medium-High,,,,1,MAS registered broker / expat medical; company-level not individual agents,MAS / industry,name_only
+27,AIA International Wealth Private Limited,Licensed financial adviser (MAS),Medium-High,https://www.aiaiw.com.sg,+65 62488000,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+28,Amspex Insurance Brokers Pte Ltd,Insurance broker,Medium-High,,,,1,MAS-registered broker (CapitalMarkets.SG directory),CapitalMarkets.SG / MAS,name_only
+29,Apeiron Wealth Advisory Pte. Ltd.,Licensed financial adviser (MAS),Medium-High,,+65 97728122,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+30,Athena Best Financial (singapore) Pte. Limited,Licensed financial adviser (MAS),Medium-High,https://www.athenabest.com.sg,+65 69808152,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+31,Autowealth Private Limited,Licensed financial adviser (MAS),Medium-High,http://www.autowealth.sg,+65 67777249,clientservices@autowealth.sg,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+32,Avrio Wealth Pte Ltd,Financial advisory firm,Medium-High,,,,1,AFAS ordinary firm member — verify on MAS FID before outreach,AFAS firm membership,name_only
+33,Bolttech Insurance Brokers Pte Ltd,Insurance broker / insurtech,Medium-High,https://www.bolttech.io,,,1,Insurtech broker; digital distribution,SIBA members directory,name_only
+34,CNRST Pte. Ltd.,Licensed financial adviser (MAS),Medium-High,http://www.cnrst.sg,+65 65381855,askme@cnrst.sg,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+35,Cornerstone Planners,Financial advisory firm,Medium-High,,,,1,Independent planning brand cited in industry guides — verify MAS status; company-level not individual agents,Industry guides,name_only
+36,eazy.insure / digital broker brands,Digital insurance broker,Medium-High,,,,1,Digital broker — verify current trading name; company-level not individual agents,Industry roundup,name_only
+37,Eternal Financial Advisory Pte. Ltd.,Licensed financial adviser (MAS),Medium-High,http://www.eternal-fa.com,+65 62990188,enquiry@eternal-fa.com,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+38,Frontier Wealth Management Pte. Ltd.,Licensed financial adviser (MAS),Medium-High,http://www.frontier-wealth.com,+65 69776518,join.us@frontier-wealth.com,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+39,FWD Singapore,Life insurer (digital/agency),Medium-High,https://www.fwd.com.sg,+65 6820 8888,,,Digital-first life insurer; partnership distribution,Official site,partial
+40,Galaxy Insurance Consultants Pte Ltd,Insurance broker,Medium-High,,,,1,SIBA + AFAS associate member,SIBA / AFAS,name_only
+41,Gen Financial Advisory Pte. Ltd.,Licensed financial adviser (MAS),Medium-High,http://www.gen.com.sg,+65 65898388,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+42,GenRiver Financial Pte. Ltd.,Licensed financial adviser (MAS),Medium-High,http://www.genriver.com,+65 62221500,info@genriver.com,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+43,Global Financial Consultants Pte. Ltd.,Licensed financial adviser (MAS),Medium-High,http://www.gfcadvice.com,+65 65322711,info@gfcadvice.com,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+44,Howden Insurance Brokers (S.) Pte. Limited,Insurance broker,Medium-High,https://www.howdengroup.com,,,1,Broker with SME/personal lines presence,SIBA members directory,name_only
+45,HSBC Life (Singapore),Life insurer,Medium-High,https://www.hsbc.com.sg/insurance,,,,Bank-affiliated life insurer; verify current brand contacts,Public brand,name_only
+46,iFAST Financial Pte. Ltd.,Licensed financial adviser (MAS),Medium-High,http://www.ifastfinancial.com,+65 65358033,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+47,Iharvest Wealth Management Pte. Ltd.,Licensed financial adviser (MAS),Medium-High,https://www.iharvestwm.com,+65 64164888,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+48,Infinitum Financial Advisory Pte. Ltd.,Licensed financial adviser (MAS),Medium-High,https://www.incomeadvisoryfa.com.sg/,+65 66815785,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+49,Infinity Financial Advisory Pte. Ltd.,Licensed financial adviser (MAS),Medium-High,https://www.infinityfa.com.sg,+65 67309813,reachus@infinityfa.com.sg,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+50,Legacy FA Pte. Ltd.,Licensed financial adviser (MAS),Medium-High,https://www.LegacyFA-Asia.com,+65 66227801,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+51,Life Planning Associates Private Limited,Licensed financial adviser (MAS),Medium-High,http://www.lpa.com.sg,+65 63442781,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+52,Pacific Prime Singapore,Insurance broker / expat health,Medium-High,https://www.pacificprime.com,,,1,Expat health broker — consumer lead adjacency; company-level not individual agents,Public brand,name_only
+53,PolicyPal,Insurtech,Medium-High,https://www.policypal.com,,,1,Insurance management / distribution tech,Public brand,name_only
+54,Poni Financial Advisory Pte. Ltd.,Licensed financial adviser (MAS),Medium-High,,+65 68718839,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+55,SG Alliance Pte. Ltd.,Licensed financial adviser (MAS),Medium-High,,+65 68663113,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+56,Singcapital Private Limited,Licensed financial adviser (MAS),Medium-High,http://www.singcapital.com.sg,+65 68014088,enquiry@singcapital.com.sg,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+57,Stellar Financial Pte. Ltd.,Licensed financial adviser (MAS),Medium-High,,+65 60413990,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+58,Times Insurance Brokers Pte Ltd,Insurance broker,Medium-High,,,,1,Local general broker (SIBA),SIBA members directory,name_only
+59,Tokio Marine Financial Advisers (singapore) Private Limited,Licensed financial adviser (MAS),Medium-High,,+65 65926100,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+60,Tokio Marine Life Insurance Singapore,Life insurer (agency channel),Medium-High,https://www.tokiomarine.com,+65 6221 6111,,,Insurer + Tokio Marine FA arm,Official site,partial
+61,Unicorn Financial Solutions Pte. Limited,Licensed financial adviser (MAS),Medium-High,,+65 68873885,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+62,WYNNES Financial Advisers Pte. Ltd.,Licensed financial adviser (MAS),Medium-High,,+65 68461686,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+63,1291 Asia Pte. Ltd.,Licensed financial adviser (MAS),Medium,http://www.1291group.com,+65 60150780,info@1291group.com,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+64,Acorn International Network Pte Ltd,Insurance broker,Medium,,,,1,SIBA member broker; company-level not individual agents,SIBA members directory,name_only
+65,Actuals Financial Pte. Ltd.,Licensed financial adviser (MAS),Medium,https://www.actualsfinancial.com/,+65 98786949,dpo@actualsfinancial.com,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+66,Aon Singapore Pte Ltd,Insurance broker,Medium,https://www.aon.com/singapore,,,1,Global broker; more corporate EB — Medium fit for B2C lifestyle lists,SIBA members directory,name_only
+67,Arthur J. Gallagher (Singapore) Pte. Ltd.,Insurance broker,Medium,https://www.ajg.com,,,1,Global broker,MAS / industry,name_only
+68,Associated Insurance Brokers Pte Ltd,Insurance broker,Medium,,,,1,SIBA member,SIBA members directory,name_only
+69,AU Group (S) Pte Ltd,Insurance broker,Medium,,,,1,SIBA member; company-level not individual agents,SIBA members directory,name_only
+70,Aviva Financial Advisers (legacy — see Singlife FA),Financial advisory firm,Medium,,,,1,Brand migrated into Singlife ecosystem; company-level not individual agents,Industry news,name_only
+71,Berry Palmer & Lyle Singapore Pte Ltd,Insurance broker,Medium,,,,1,SIBA member; company-level not individual agents,SIBA members directory,name_only
+72,Beyond Wealth Management Pte. Ltd.,Licensed financial adviser (MAS),Medium,,+65 60190600,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+73,Bill Morrisons Capital Pte. Ltd.,Licensed financial adviser (MAS),Medium,,+65 96780851,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+74,BMS Asia Risk Solutions Pte Ltd,Insurance broker,Medium,,,,1,SIBA member; company-level not individual agents,SIBA members directory,name_only
+75,Charles Monat Associates Pte. Ltd.,Licensed financial adviser (MAS),Medium,http://www.monat.com,+65 65129888,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+76,Chartwell Associates Pte. Ltd.,Licensed financial adviser (MAS),Medium,,+65 62255707,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+77,China Life Insurance (Singapore),Life insurer,Medium,https://www.chinalife.com.sg,,,,Life insurer; agency channel,Public brand,name_only
+78,Comfortdelgro Insurance Brokers Pte Ltd,Insurance broker,Medium,,,,1,SIBA member; ComfortDelGro group,SIBA members directory,name_only
+79,Crownstreams Global Wealth Advisory Pte. Ltd.,Licensed financial adviser (MAS),Medium,,+65 98458662,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+80,De'Hills Risk Services Pte Ltd,Insurance broker,Medium,,,,1,SIBA member; company-level not individual agents,SIBA members directory,name_only
+81,Dickson Insurance Brokers Pte Ltd,Insurance broker,Medium,,,,1,SIBA member,SIBA members directory,name_only
+82,Dollar Bureau,Financial content / adviser network,Medium,https://dollarbureau.com,,,1,Content + adviser referral network (not necessarily licensed FA itself); company-level not individual agents,Public brand,name_only
+83,El-mandate Advisory Pte. Ltd.,Licensed financial adviser (MAS),Medium,,+65 66318999,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+84,Everest Prestige Pte. Ltd.,Licensed financial adviser (MAS),Medium,https://www.eppl.sg,+65 67151552,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+85,FPA Financial Corporation Pte. Ltd.,Licensed financial adviser (MAS),Medium,http://www.fpafinancial.com,+65 63231788,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+86,Global Wealth Technology Pte. Ltd.,Licensed financial adviser (MAS),Medium,https://growbeansprout.com,+65 80226120,support@growbeansprout.com,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+87,Grandtag Financial Consultancy (singapore) Pte Ltd,Licensed financial adviser (MAS),Medium,https://www.grandtag.com,+65 63277318,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+88,Havend Pte. Ltd.,Licensed financial adviser (MAS),Medium,,+65 63093340,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+89,Ipg Financial Services Pte. Ltd.,Licensed financial adviser (MAS),Medium,,+65 63276886,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+90,Ivan Insurance Broker's Pte Ltd,Insurance broker,Medium,,,,1,SIBA member; company-level not individual agents,SIBA members directory,name_only
+91,KIB Insurance Brokers (S) Pte Ltd,Insurance broker,Medium,,,,1,SIBA member,SIBA members directory,name_only
+92,Kyoritsu Insurance Brokers (Singapore) Pte. Ltd.,Insurance broker,Medium,,,,1,SIBA member; company-level not individual agents,SIBA members directory,name_only
+93,LCH Insurance Brokers Pte Ltd,Insurance broker,Medium,,,,1,SIBA member,SIBA members directory,name_only
+94,Linden Group Associates Pte. Ltd.,Licensed financial adviser (MAS),Medium,,+65 64388090,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+95,Lioner International Consultancy Pte. Limited,Licensed financial adviser (MAS),Medium,https://www.lioner.com/,+65 64388858,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+96,Lockton Companies (Singapore) Pte Ltd,Insurance broker,Medium,https://www.lockton.com,,,1,Independent global broker,SIBA members directory,name_only
+97,LSG Insurance Pte. Ltd.,Licensed financial adviser (MAS),Medium,https://www.lsg-insurance.com,+65 65688312,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+98,Marsh (Singapore) Pte Ltd,Insurance broker,Medium,https://www.marsh.com,,,1,Global broker; corporate-heavy,SIBA members directory,name_only
+99,Maybank Research Pte. Ltd.,Licensed financial adviser (MAS),Medium,http://www.kimengresearch.com,+65 63363666,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+100,Meridian Global Advisory Pte. Ltd.,Licensed financial adviser (MAS),Medium,,+65 80773813,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+101,Metropolitan Broking Services Pte Ltd,Licensed financial adviser (MAS),Medium,,+65 63443838,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+102,Mitsui Bussan Pana Harrison Pte. Ltd.,Insurance broker,Medium,,,,1,SIBA / AFAS associate,SIBA / AFAS,name_only
+103,Morningstar Investment Adviser Singapore Pte. Limited,Licensed financial adviser (MAS),Medium,http://www.sg.morningstar.com,+65 63401299,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+104,NCI Brokers (Asia) Pte Ltd,Insurance broker,Medium,,,,1,SIBA member; company-level not individual agents,SIBA members directory,name_only
+105,Neba Private Clients Pte. Ltd.,Licensed financial adviser (MAS),Medium,https://nebaprivateclients.com/,+65 69711605,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+106,Newstate Stenhouse (S) Pte Ltd,Insurance broker,Medium,,,,1,SIBA member; company-level not individual agents,SIBA members directory,name_only
+107,Odeon Insurance Brokers Pte Ltd,Insurance broker,Medium,,,,1,SIBA member,SIBA members directory,name_only
+108,Oneglobal Broking Singapore Pte Ltd,Insurance broker,Medium,,,,1,SIBA member; company-level not individual agents,SIBA members directory,name_only
+109,PAFA Financial Advisory Pte. Ltd.,Licensed financial adviser (MAS),Medium,https://www.PAFAdvisory.com,+65 60289880,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+110,PC Financial (sg) Pte. Ltd.,Licensed financial adviser (MAS),Medium,http://www.pcfinancial.sg,+65 68226818,admin@pcfinancial.sg,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+111,PCMI Insurance Brokers Pte Ltd,Insurance broker,Medium,,,,1,SIBA member; company-level not individual agents,SIBA members directory,name_only
+112,Pfpfa Pte. Ltd.,Licensed financial adviser (MAS),Medium,,+65 96721188,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+113,Phillip Securities Research Pte Ltd,Licensed financial adviser (MAS),Medium,http://www.phillip.com.sg/Research/,+65 65311240,talktophillip@phillip.com.sg,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+114,Price Forbes Broking (Asia) Pte. Ltd,Insurance broker,Medium,,,,1,SIBA member; company-level not individual agents,SIBA members directory,name_only
+115,Private Client Services By Mercer Pte. Ltd.,Licensed financial adviser (MAS),Medium,http://www.mercerpcs.com,+65 63982800,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+116,Progeny (sg) Pte. Ltd.,Licensed financial adviser (MAS),Medium,https://www.theprogenygroup.com,+65 62250825,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+117,"R. E. Lee International Asia, Llc",Licensed financial adviser (MAS),Medium,,+65 62967888,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+118,RVC Insurance Brokers Pte Ltd,Insurance broker,Medium,,,,1,SIBA member; company-level not individual agents,SIBA members directory,name_only
+119,Shenton Insurance Brokers Pte Ltd,Insurance broker,Medium,,,,1,SIBA member,SIBA members directory,name_only
+120,Sime Darby Insurance Brokers (S) Pte Ltd,Insurance broker,Medium,,,,1,SIBA member,SIBA members directory,name_only
+121,Specialist Risk Group Singapore Pte Ltd,Insurance broker,Medium,,,,1,SIBA member,SIBA members directory,name_only
+122,Tallrock Capital Pte. Ltd.,Licensed financial adviser (MAS),Medium,http://www.tallrockcapital.com,+65 68297025,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+123,Tan Insurance Brokers Pte Ltd,Insurance broker,Medium,,,,1,SIBA member,SIBA members directory,name_only
+124,Tigermar Global Pte Limited,Insurance broker,Medium,,,,1,SIBA member; company-level not individual agents,SIBA members directory,name_only
+125,Trustbox Pte. Ltd.,Licensed financial adviser (MAS),Medium,,+65 62213239,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+126,Universal Wealth Financial Pte. Ltd.,Licensed financial adviser (MAS),Medium,,+65 82840181,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial
+127,Willis Towers Watson Brokers (Singapore) Pte Ltd,Insurance broker,Medium,https://www.wtwco.com,,,1,Global broker / WTW,SIBA members directory,name_only
+128,Willy Insurance Brokers Pte Ltd,Insurance broker,Medium,,,,1,SIBA member,SIBA members directory,name_only
+129,YF Prestige Advisory Singapore Pte. Limited,Licensed financial adviser (MAS),Medium,,+65 64239969,,1,Company/HQ FA firm — not individual FAR; verify licence on MAS FID,MAS Financial Institutions Directory,partial

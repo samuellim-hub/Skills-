@@ -1,0 +1,56 @@
+rank,business_name,category,segment_fit,website,phone,email,outlets_approx,notes,source,verified_status
+1,ERA Realty Network Pte Ltd,Major estate agency,High,https://www.era.com.sg,+65 6226 2000,era@era.com.sg,8500,2nd largest by agents (CEA); brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,partial
+2,Ohmyhome Pte Ltd,Proptech / agency,High,https://www.ohmyhome.com,+65 9755 9283,hello@ohmyhome.com,20,Listed proptech; lead-gen native; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,partial
+3,SRI Pte Ltd,Major estate agency,High,https://www.sri.com.sg,+65 6958 5000,admin@sri.com.sg,1600,5th largest by agents (CEA); brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,partial
+4,OrangeTee & Tie Pte Ltd,Major estate agency,High,https://www.orangetee.com,,agency@orangetee.com,2500,4th largest; research + agency; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,partial
+5,99.co,Proptech marketplace,High,https://www.99.co,,,1,Listing marketplace — partner/lead channel; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,partial
+6,C&H Properties Pte Ltd,Estate agency,High,,,,190,CEA top-10 by agents; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+7,Century 21 Singapore,Estate agency franchise,High,https://www.century21.com.sg,,,130,CEA top-10; franchise network; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,partial
+8,Huttons Asia Pte Ltd,Major estate agency,High,https://www.huttons.com.sg,,,5800,3rd largest by agents (CEA); brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,partial
+9,PropertyGuru Singapore,Proptech marketplace,High,https://www.propertyguru.com.sg,,,1,Dominant listing portal; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,partial
+10,PropNex Realty Pte Ltd,Major estate agency,High,https://www.propnex.com,,,14000,Largest CEA agency by agent count (CEA industry stats); brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,partial
+11,Propseller Pte Ltd,Proptech / agency,High,https://www.propseller.com,,,16,Proptech sales org; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,partial
+12,SN Real Estate Pte Ltd,Estate agency,High,,,,170,CEA top-10 by agents; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+13,Storeys Pte Ltd,Estate agency / proptech,Medium-High,https://www.storeys.com,,advertising@storeys.com,13,Proptech-oriented agency; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,partial
+14,EdgeProp Singapore,Proptech / media,Medium-High,https://www.edgeprop.sg,+65 6970 7793,,1,SPH proptech / listings; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,partial
+15,Asiapac Real Estate Services Pte Ltd,Estate agency,Medium-High,,,,31,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+16,Asset Property Pte Ltd,Estate agency,Medium-High,,,,42,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+17,CBRE Pte Ltd,Commercial / residential consultancy,Medium-High,https://www.cbre.com.sg,,,100,CEA top-10; more institutional; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,partial
+18,Colliers International (Singapore),Property consultancy,Medium-High,https://www.colliers.com/en-sg,,,,International consultancy; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,partial
+19,Crestbrick Pte Ltd,Estate agency,Medium-High,,,,33,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+20,Jones Lang LaSalle Property Consultants Pte Ltd,Property consultancy,Medium-High,https://www.jll.com.sg,,,8,JLL SG; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,partial
+21,KF Property Network Pte Ltd,Estate agency,Medium-High,,,,90,CEA top-10 by agents; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+22,Knight Frank Pte Ltd,Property consultancy,Medium-High,https://www.knightfrank.com.sg,,,30,International consultancy + agency; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,partial
+23,Landplus Property Network Pte Ltd,Estate agency,Medium-High,,,,40,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+24,List International Realty Pte Ltd,Estate agency,Medium-High,,,,39,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+25,Mindlink Groups Pte Ltd,Estate agency,Medium-High,,,,87,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+26,Nexdoor Pte Ltd,Estate agency / proptech,Medium-High,,,,3,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+27,Realstar Premier Group Pte Ltd,Estate agency,Medium-High,,,,87,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+28,Ripton Realty Pte Ltd,Estate agency,Medium-High,,,,35,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+29,Savills (Singapore) Pte Ltd,Property consultancy,Medium-High,https://www.savills.com.sg,,,,International consultancy; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,partial
+30,Senturion Real Estate Pte Ltd,Estate agency,Medium-High,,,,32,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+31,Singapore Estate Agency Pte Ltd,Estate agency,Medium-High,,,,55,PropKaki high deal volume; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+32,AF Holdings Pte Ltd,Estate agency,Medium,,,,6,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+33,AKG Realty Pte Ltd,Estate agency,Medium,,,,3,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+34,Alister & Lee Properties,Estate agency,Medium,,,,13,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+35,Apex Link Properties Pte Ltd,Estate agency,Medium,,,,5,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+36,Ascend Property Consultants Pte Ltd,Estate agency,Medium,,,,3,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+37,Asianprime Properties Pte Ltd,Estate agency,Medium,,,,6,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+38,Bluenest Pte Ltd,Estate agency,Medium,,,,4,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+39,Brilliance Capital Pte Ltd,Estate agency,Medium,,,,20,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+40,Cartus Corporation Pte Ltd,Relocation / estate,Medium,,,,8,Corporate relocation; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+41,Citiprop Property Management Pte Ltd,Estate / PM,Medium,,,,12,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+42,Citiscape Properties,Estate agency,Medium,,,,4,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+43,Citygarden Property Services Pte Ltd,Estate agency,Medium,,,,6,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+44,Cityhomes Pte Ltd,Estate agency,Medium,,,,13,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+45,CLS Property Management Services,Estate agency / PM,Medium,,,,4,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+46,Colossians Real Estate Pte Ltd,Estate agency,Medium,,,,3,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+47,Connection Real Estate Pte Ltd,Estate agency,Medium,,,,7,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+48,CRM Property Consultant,Estate agency,Medium,,,,3,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+49,Cross Connections Network Pte Ltd,Estate agency,Medium,,,,5,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+50,Cushman & Wakefield Singapore,Property consultancy,Medium,https://www.cushmanwakefield.com,,,,International consultancy; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,partial
+51,Deans Realtors Pte Ltd,Estate agency,Medium,,,,22,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+52,Dream Builders Realty Pte Ltd,Estate agency,Medium,,,,7,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+53,Eastgate Realty Pte Ltd,Estate agency,Medium,,,,3,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+54,Excel Active Properties Pte Ltd,Estate agency,Medium,,,,3,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
+55,Exon Property Pte Ltd,Estate agency,Medium,,,,10,PropKaki ranked; brand/HQ dedupe (not every salesperson),CEA industry stats / PropKaki agency ranking / Official sites,name_only
